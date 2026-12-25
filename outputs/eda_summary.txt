@@ -1,0 +1,40 @@
+=== EXPLORATORY DATA ANALYSIS (EDA) SUMMARY ===
+Raw Dataset Shape: (1215, 12)
+Duplicates Removed: 15
+Missing Values Before Cleaning: {'Order_ID': 0, 'Order_Date': 0, 'Category': 0, 'Region': 0, 'Customer_Segment': 0, 'Payment_Method': 18, 'Quantity': 0, 'Unit_Price': 0, 'Discount': 12, 'Sales': 0, 'Profit': 0, 'Customer_Rating': 36}
+Cleaned Dataset Shape: (1200, 14)
+
+--- Key Performance Indicators (KPIs) ---
+Total Revenue:      $648,013.45
+Total Profit:       $123,920.05
+Avg Order Value:    $540.01
+Total Units Sold:   3,630
+Avg Customer Rating:4.05 / 5.0
+
+--- Sales & Profit by Category ---
+                    Sales    Profit  Quantity
+Category                                     
+Electronics     421978.02  62891.99       898
+Home & Kitchen   78060.59  19793.93       681
+Sports           74448.54  17021.78       570
+Apparel          58132.78  18534.51       883
+Books            15393.52   5677.84       598
+
+--- Sales & Profit by Region ---
+            Sales    Profit
+Region                     
+North   192711.59  36590.80
+South   164138.10  32359.95
+West    152030.41  28584.39
+East    139133.35  26384.91
+
+--- Numerical Descriptive Statistics ---
+       Quantity  Unit_Price  Discount    Sales   Profit  Customer_Rating
+count   1200.00     1200.00   1200.00  1200.00  1200.00          1200.00
+mean       3.02      191.84      0.06   540.01   103.27             4.05
+std        1.41      221.27      0.07   728.66   113.88             0.60
+min        1.00        8.04      0.00     7.77    -6.18             2.10
+25%        2.00       43.53      0.00   113.37    31.40             3.70
+50%        3.00      106.50      0.05   256.69    64.68             4.10
+75%        4.00      214.84      0.10   641.62   133.76             4.50
+max        5.00      897.41      0.20  4300.60   804.57             5.00

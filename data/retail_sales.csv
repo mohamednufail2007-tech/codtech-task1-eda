@@ -1,0 +1,1216 @@
+Order_ID,Order_Date,Category,Region,Customer_Segment,Payment_Method,Quantity,Unit_Price,Discount,Sales,Profit,Customer_Rating
+ORD-10000,2025-01-09,Books,South,Consumer,Credit Card,4,28.96,0.15,98.46,30.96,3.7
+ORD-10001,2025-05-11,Home & Kitchen,South,Consumer,Credit Card,3,132.43,,377.43,105.03,3.1
+ORD-10002,2025-01-05,Sports,North,Consumer,Debit Card,2,218.85,0.0,437.7,82.04,5.0
+ORD-10003,2025-06-11,Books,North,Consumer,UPI,4,34.29,0.1,123.44,47.93,3.4
+ORD-10004,2025-10-24,Electronics,West,Corporate,Debit Card,4,140.73,0.0,562.92,126.13,4.0
+ORD-10005,2025-08-29,Sports,West,Corporate,Debit Card,4,31.87,0.1,114.73,24.2,4.0
+ORD-10006,2025-04-26,Books,West,Consumer,UPI,3,30.26,0.05,86.24,33.79,4.6
+ORD-10007,2025-06-05,Books,South,Corporate,Debit Card,5,25.99,0.0,129.95,54.16,4.4
+ORD-10008,2025-05-15,Electronics,North,Consumer,Net Banking,2,322.94,0.0,645.88,103.8,3.6
+ORD-10009,2025-09-25,Apparel,South,Home Office,Credit Card,5,63.15,0.1,284.18,89.92,3.9
+ORD-10010,2025-04-08,Home & Kitchen,South,Corporate,Debit Card,2,172.79,0.0,345.58,88.38,4.0
+ORD-10011,2025-02-03,Sports,North,Consumer,Credit Card,2,218.39,0.15,371.26,61.9,4.6
+ORD-10012,2025-07-04,Apparel,West,Corporate,Credit Card,3,79.54,0.1,214.76,71.69,3.3
+ORD-10013,2025-10-30,Books,West,Corporate,UPI,3,22.26,0.1,60.1,22.79,5.0
+ORD-10014,2025-06-24,Apparel,South,Consumer,Debit Card,4,46.13,0.0,184.52,60.67,3.6
+ORD-10015,2025-03-16,Electronics,South,Home Office,Credit Card,2,527.1,0.1,948.78,102.46,4.1
+ORD-10016,2025-01-17,Apparel,South,Home Office,UPI,5,51.2,0.2,204.8,47.23,3.3
+ORD-10017,2025-12-11,Electronics,North,Consumer,UPI,2,559.99,0.0,1119.98,226.21,3.3
+ORD-10018,2025-10-05,Books,North,Corporate,Credit Card,3,33.04,0.0,99.12,36.67,3.5
+ORD-10019,2025-02-26,Apparel,South,Corporate,Debit Card,5,22.6,0.0,113.0,40.76,3.5
+ORD-10020,2025-01-27,Books,South,Consumer,Net Banking,3,8.04,0.0,24.12,10.19,3.8
+ORD-10021,2025-02-17,Home & Kitchen,East,Consumer,Credit Card,4,66.39,0.1,239.0,54.34,3.5
+ORD-10022,2025-05-18,Sports,West,Home Office,Credit Card,5,234.68,0.05,1114.73,295.74,4.6
+ORD-10023,2025-10-24,Sports,North,Corporate,Net Banking,5,175.11,0.05,831.77,187.87,3.6
+ORD-10024,2025-02-28,Books,North,Consumer,Credit Card,3,14.36,0.0,43.08,16.96,3.5
+ORD-10025,2025-10-26,Electronics,North,Consumer,Credit Card,3,814.41,0.0,2443.23,368.15,3.8
+ORD-10026,2025-01-01,Apparel,North,Consumer,Net Banking,1,69.04,0.0,69.04,26.27,4.7
+ORD-10027,2025-09-27,Electronics,East,Home Office,Debit Card,3,491.35,0.15,1252.94,102.75,4.2
+ORD-10028,2025-04-14,Electronics,West,Corporate,,5,849.72,0.1,3823.74,537.21,4.0
+ORD-10029,2025-12-17,Books,West,Consumer,UPI,3,10.2,0.0,30.6,12.17,3.2
+ORD-10030,2025-06-23,Books,East,Home Office,Net Banking,2,15.96,0.1,28.73,9.15,3.4
+ORD-10031,2025-04-09,Sports,South,Corporate,UPI,1,160.59,0.0,160.59,38.82,3.3
+ORD-10032,2025-03-30,Home & Kitchen,North,Consumer,UPI,2,63.12,0.0,126.24,40.58,4.9
+ORD-10033,2025-10-29,Home & Kitchen,South,Consumer,Debit Card,2,157.51,0.0,315.02,90.11,4.4
+ORD-10034,2025-05-28,Apparel,South,Corporate,UPI,5,39.62,0.2,158.48,34.82,3.5
+ORD-10035,2025-05-09,Electronics,West,Consumer,UPI,3,197.34,0.1,532.82,74.15,3.7
+ORD-10036,2025-09-26,Electronics,South,Consumer,UPI,1,281.45,0.1,253.3,31.82,3.6
+ORD-10037,2025-07-16,Apparel,North,Corporate,UPI,1,63.61,0.0,63.61,28.85,3.5
+ORD-10038,2025-08-31,Electronics,South,Home Office,UPI,5,257.39,0.0,1286.95,242.66,
+ORD-10039,2025-06-12,Apparel,North,Consumer,UPI,5,30.49,0.1,137.2,39.59,3.9
+ORD-10040,2025-01-24,Home & Kitchen,West,Home Office,UPI,4,192.75,0.0,771.0,248.73,5.0
+ORD-10041,2025-01-03,Books,North,Home Office,Debit Card,1,19.85,0.2,15.88,3.89,4.9
+ORD-10042,2025-01-15,Books,North,Consumer,UPI,1,21.35,0.1,19.22,6.78,5.0
+ORD-10043,2025-07-29,Home & Kitchen,North,Consumer,Credit Card,1,35.78,0.05,33.99,10.7,4.5
+ORD-10044,2025-07-07,Books,West,Corporate,Credit Card,4,21.22,0.1,76.39,26.47,3.8
+ORD-10045,2025-09-30,Books,South,Corporate,Credit Card,4,17.8,0.2,56.96,14.13,4.5
+ORD-10046,2025-11-23,Home & Kitchen,East,Consumer,Debit Card,5,144.04,0.05,684.19,166.34,3.9
+ORD-10047,2025-03-05,Home & Kitchen,South,Corporate,UPI,1,65.05,0.1,58.54,16.02,5.0
+ORD-10048,2025-12-16,Books,North,Corporate,Credit Card,1,40.87,0.15,34.74,11.68,4.4
+ORD-10049,2025-12-07,Electronics,West,Corporate,Debit Card,5,845.14,0.0,4225.7,654.28,4.3
+ORD-10050,2025-08-13,Electronics,North,Corporate,Credit Card,5,197.87,0.15,840.95,71.01,4.2
+ORD-10051,2025-07-13,Electronics,North,Consumer,Credit Card,4,203.77,0.0,815.08,133.03,5.0
+ORD-10052,2025-03-06,Books,East,Consumer,Debit Card,1,12.27,0.1,11.04,3.98,3.2
+ORD-10053,2025-03-07,Apparel,North,Consumer,UPI,1,86.25,0.1,77.62,26.4,5.0
+ORD-10054,2025-01-07,Books,North,Home Office,Debit Card,1,12.51,0.1,11.26,4.3,4.0
+ORD-10055,2025-08-24,Books,West,Home Office,Debit Card,4,39.54,0.05,150.25,58.4,3.2
+ORD-10056,2025-06-08,Apparel,South,Corporate,Net Banking,5,101.74,0.1,457.83,119.06,3.6
+ORD-10057,2025-03-12,Apparel,North,Consumer,Credit Card,4,109.28,0.0,437.12,135.58,3.0
+ORD-10058,2025-02-18,Electronics,South,Corporate,Debit Card,2,530.33,0.0,1060.66,207.89,4.5
+ORD-10059,2025-01-24,Electronics,East,Consumer,UPI,4,897.41,0.0,3589.64,501.24,3.4
+ORD-10060,2025-08-22,Apparel,North,Consumer,Credit Card,1,20.08,0.05,19.08,6.07,
+ORD-10061,2025-09-08,Apparel,North,Consumer,Net Banking,5,61.15,0.05,290.46,97.05,4.8
+ORD-10062,2025-08-19,Apparel,East,Corporate,UPI,5,52.25,0.0,261.25,82.52,3.7
+ORD-10063,2025-02-10,Books,East,Consumer,Debit Card,4,43.1,0.15,146.54,43.12,3.9
+ORD-10064,2025-01-16,Apparel,West,Corporate,UPI,5,81.34,0.0,406.7,141.2,3.3
+ORD-10065,2025-02-08,Apparel,South,Home Office,UPI,3,107.71,0.05,306.97,104.4,3.8
+ORD-10066,2025-10-02,Apparel,North,Corporate,Credit Card,3,34.59,0.05,98.58,35.18,5.0
+ORD-10067,2025-09-28,Home & Kitchen,South,Consumer,Net Banking,2,215.83,0.0,431.66,128.73,4.6
+ORD-10068,2025-04-18,Electronics,East,Home Office,UPI,5,508.94,0.1,2290.23,302.79,3.9
+ORD-10069,2025-01-21,Home & Kitchen,North,Corporate,Credit Card,4,121.27,0.05,460.83,107.2,3.7
+ORD-10070,2025-04-27,Electronics,East,Consumer,Credit Card,1,877.29,0.0,877.29,129.73,4.1
+ORD-10071,2025-10-23,Home & Kitchen,North,Corporate,Debit Card,5,99.24,0.2,396.96,65.37,4.2
+ORD-10072,2025-02-22,Sports,West,Home Office,Credit Card,1,115.41,0.15,98.1,19.35,3.8
+ORD-10073,2025-10-18,Electronics,West,Consumer,UPI,3,576.11,0.1,1555.5,217.92,4.4
+ORD-10074,2025-06-19,Electronics,South,Consumer,UPI,1,219.88,0.15,186.9,7.85,3.5
+ORD-10075,2025-02-21,Home & Kitchen,West,Consumer,Credit Card,4,87.61,0.15,297.87,54.04,3.5
+ORD-10076,2025-12-07,Home & Kitchen,West,Consumer,UPI,3,62.68,0.0,188.04,59.45,4.3
+ORD-10077,2025-07-09,Apparel,North,Corporate,Credit Card,3,26.88,0.1,72.58,21.95,3.3
+ORD-10078,2025-09-03,Apparel,South,Consumer,Net Banking,4,114.61,0.1,412.6,106.24,4.6
+ORD-10079,2025-02-05,Books,East,Consumer,,4,29.81,0.0,119.24,56.12,4.1
+ORD-10080,2025-05-16,Apparel,North,Consumer,Credit Card,2,56.25,0.0,112.5,39.28,2.9
+ORD-10081,2025-08-19,Home & Kitchen,South,Consumer,UPI,5,104.69,0.0,523.45,152.6,4.2
+ORD-10082,2025-08-24,Books,North,Consumer,UPI,3,23.97,0.1,64.72,23.43,3.0
+ORD-10083,2025-01-23,Electronics,West,Corporate,Net Banking,1,613.86,0.1,552.47,65.73,4.6
+ORD-10084,2025-08-09,Electronics,South,Consumer,UPI,1,842.88,0.1,758.59,82.06,3.9
+ORD-10085,2025-12-11,Electronics,West,Consumer,UPI,2,847.57,0.0,1695.14,413.02,5.0
+ORD-10086,2025-10-15,Books,South,Home Office,Net Banking,4,22.49,0.0,89.96,38.69,4.8
+ORD-10087,2025-03-17,Apparel,North,Home Office,Credit Card,3,52.87,0.05,150.68,52.69,3.4
+ORD-10088,2025-11-30,Electronics,West,Consumer,UPI,2,471.82,0.05,896.46,154.45,2.8
+ORD-10089,2025-09-07,Apparel,North,Consumer,Credit Card,3,80.31,0.15,204.79,50.15,3.6
+ORD-10090,2025-01-21,Electronics,North,Consumer,UPI,5,480.22,0.15,2040.94,292.52,3.3
+ORD-10091,2025-02-16,Books,South,Consumer,UPI,3,32.37,0.15,82.54,24.74,5.0
+ORD-10092,2025-12-03,Apparel,East,Consumer,Net Banking,1,78.76,0.15,66.95,18.98,4.1
+ORD-10093,2025-03-18,Home & Kitchen,South,Home Office,UPI,1,87.54,0.2,70.03,9.16,4.7
+ORD-10094,2025-02-05,Home & Kitchen,North,Corporate,Credit Card,3,92.42,0.05,263.4,51.04,3.9
+ORD-10095,2025-06-14,Apparel,South,Consumer,Debit Card,3,58.54,0.0,175.62,63.14,4.0
+ORD-10096,2025-07-11,Home & Kitchen,North,Home Office,Debit Card,5,43.45,0.0,217.25,55.56,4.1
+ORD-10097,2025-07-29,Electronics,North,Consumer,UPI,3,249.53,0.0,748.59,90.07,4.8
+ORD-10098,2025-08-29,Electronics,South,Consumer,Debit Card,4,684.03,0.0,2736.12,536.88,4.3
+ORD-10099,2025-12-31,Sports,North,Consumer,Credit Card,3,113.38,0.0,340.14,110.07,3.4
+ORD-10100,2025-10-05,Sports,South,Consumer,UPI,2,71.49,0.2,114.38,23.07,5.0
+ORD-10101,2025-01-10,Books,East,Home Office,Credit Card,4,28.82,0.0,115.28,45.22,3.9
+ORD-10102,2025-02-02,Home & Kitchen,East,Consumer,Credit Card,4,172.33,0.2,551.46,99.41,3.8
+ORD-10103,2025-01-01,Sports,North,Corporate,Net Banking,4,81.78,0.1,294.41,69.67,2.3
+ORD-10104,2025-05-25,Books,South,Consumer,Debit Card,1,38.59,0.1,34.73,13.32,4.5
+ORD-10105,2025-05-08,Books,North,Home Office,Credit Card,4,42.32,0.1,152.35,51.75,4.2
+ORD-10106,2025-12-07,Apparel,West,Corporate,Credit Card,2,83.7,0.0,167.4,58.76,4.2
+ORD-10107,2025-05-14,Home & Kitchen,North,Consumer,Net Banking,4,155.44,0.1,559.58,133.75,3.8
+ORD-10108,2025-01-12,Electronics,North,Consumer,Credit Card,4,161.01,0.0,644.04,126.63,3.7
+ORD-10109,2025-11-19,Sports,South,Home Office,Credit Card,4,246.92,0.2,790.14,123.27,
+ORD-10110,2025-04-05,Apparel,North,Consumer,Credit Card,5,60.14,0.0,300.7,104.16,4.4
+ORD-10111,2025-11-30,Electronics,North,Consumer,Credit Card,3,840.64,0.0,2521.92,558.34,4.5
+ORD-10112,2025-10-10,Home & Kitchen,North,Home Office,Credit Card,1,137.9,0.1,124.11,33.05,3.9
+ORD-10113,2025-11-18,Apparel,East,Consumer,Net Banking,4,15.53,0.1,55.91,17.57,4.7
+ORD-10114,2025-10-27,Electronics,East,Consumer,Credit Card,4,150.06,0.05,570.23,117.79,4.0
+ORD-10115,2025-02-22,Sports,East,Consumer,UPI,1,183.3,0.1,164.97,32.73,3.8
+ORD-10116,2025-08-17,Books,West,Consumer,Debit Card,1,28.82,0.0,28.82,12.93,4.2
+ORD-10117,2025-05-31,Books,South,Consumer,UPI,2,8.98,0.1,16.16,5.92,3.2
+ORD-10118,2025-08-18,Home & Kitchen,West,Consumer,Debit Card,5,169.97,0.0,849.85,321.35,4.3
+ORD-10119,2025-09-30,Apparel,East,Consumer,UPI,3,113.0,0.0,339.0,106.52,3.1
+ORD-10120,2025-07-02,Apparel,West,Consumer,UPI,5,72.09,0.0,360.45,118.7,3.4
+ORD-10121,2025-04-25,Apparel,East,Consumer,UPI,5,68.56,0.0,342.8,124.29,2.8
+ORD-10122,2025-12-01,Electronics,South,Home Office,Debit Card,3,124.27,,372.81,71.55,4.0
+ORD-10123,2025-08-31,Home & Kitchen,South,Corporate,,4,178.4,0.05,677.92,212.53,5.0
+ORD-10124,2025-11-20,Electronics,South,Consumer,Debit Card,2,377.96,0.0,755.92,120.91,4.0
+ORD-10125,2025-03-28,Apparel,North,Consumer,Credit Card,1,116.06,0.0,116.06,43.77,4.5
+ORD-10126,2025-11-02,Home & Kitchen,South,Corporate,UPI,2,97.75,0.05,185.72,53.84,
+ORD-10127,2025-04-29,Electronics,North,Consumer,Debit Card,3,560.76,0.0,1682.28,338.37,4.4
+ORD-10128,2025-06-18,Electronics,North,Consumer,Credit Card,1,330.87,0.1,297.78,30.13,3.6
+ORD-10129,2025-11-11,Apparel,West,Corporate,Debit Card,2,33.47,0.2,53.55,15.65,3.7
+ORD-10130,2025-05-10,Electronics,East,Consumer,Credit Card,1,724.43,0.05,688.21,132.05,4.1
+ORD-10131,2025-04-02,Sports,East,Corporate,Credit Card,4,139.18,0.15,473.21,96.06,3.7
+ORD-10132,2025-12-01,Apparel,South,Home Office,Debit Card,5,76.7,0.0,383.5,136.58,3.7
+ORD-10133,2025-12-18,Home & Kitchen,East,Corporate,Credit Card,5,213.26,0.0,1066.3,305.8,4.7
+ORD-10134,2025-04-24,Apparel,West,Consumer,UPI,2,125.81,0.1,226.46,67.4,4.8
+ORD-10135,2025-04-22,Electronics,East,Consumer,UPI,3,787.4,0.1,2125.98,317.25,3.0
+ORD-10136,2025-03-25,Sports,East,Consumer,Debit Card,5,65.03,0.15,276.38,51.39,3.6
+ORD-10137,2025-01-09,Apparel,South,Corporate,UPI,3,83.34,0.0,250.02,81.14,3.8
+ORD-10138,2025-07-21,Books,South,Home Office,UPI,2,40.49,0.1,72.88,23.22,4.5
+ORD-10139,2025-04-04,Electronics,East,Home Office,Debit Card,2,412.08,0.0,824.16,129.75,4.8
+ORD-10140,2025-11-06,Apparel,West,Consumer,UPI,4,26.63,0.0,106.52,37.99,5.0
+ORD-10141,2025-03-04,Apparel,South,Home Office,Net Banking,3,108.26,0.0,324.78,113.41,3.8
+ORD-10142,2025-08-20,Sports,South,Consumer,Debit Card,5,135.62,0.2,542.48,90.3,3.8
+ORD-10143,2025-07-04,Apparel,South,Corporate,UPI,5,79.91,0.0,399.55,145.85,4.5
+ORD-10144,2025-08-12,Apparel,South,Consumer,Net Banking,1,127.95,0.15,108.76,27.86,
+ORD-10145,2025-02-11,Home & Kitchen,West,Consumer,UPI,4,143.41,0.1,516.28,141.45,4.0
+ORD-10146,2025-06-20,Home & Kitchen,East,Consumer,Credit Card,2,107.87,0.1,194.17,43.1,3.8
+ORD-10147,2025-08-17,Apparel,South,Home Office,Credit Card,3,57.55,0.1,155.38,44.59,2.4
+ORD-10148,2025-05-05,Home & Kitchen,South,Consumer,UPI,2,106.44,0.15,180.95,39.71,4.2
+ORD-10149,2025-11-16,Electronics,South,Consumer,Credit Card,2,212.35,0.0,424.7,53.05,4.0
+ORD-10150,2025-07-13,Books,North,Consumer,UPI,2,37.41,0.0,74.82,28.15,4.9
+ORD-10151,2025-05-13,Sports,South,Consumer,UPI,1,221.05,0.05,210.0,55.53,4.1
+ORD-10152,2025-01-12,Electronics,West,Home Office,UPI,4,341.83,0.0,1367.32,174.85,3.3
+ORD-10153,2025-03-03,Apparel,East,Consumer,Credit Card,1,49.94,0.0,49.94,19.15,3.9
+ORD-10154,2025-06-23,Electronics,North,Consumer,Debit Card,2,801.98,0.0,1603.96,361.43,2.7
+ORD-10155,2025-05-27,Apparel,East,Corporate,UPI,1,17.76,0.0,17.76,6.02,3.3
+ORD-10156,2025-11-15,Home & Kitchen,East,Consumer,Credit Card,1,126.49,0.0,126.49,36.52,4.5
+ORD-10157,2025-10-14,Apparel,North,Consumer,UPI,2,68.32,0.0,136.64,52.41,3.9
+ORD-10158,2025-02-28,Books,East,Consumer,UPI,5,33.53,0.15,142.5,44.32,4.7
+ORD-10159,2025-08-04,Books,East,Consumer,UPI,5,14.05,0.0,70.25,29.93,2.8
+ORD-10160,2025-06-15,Electronics,West,Consumer,UPI,2,641.3,0.2,1026.08,61.43,3.9
+ORD-10161,2025-02-06,Sports,North,Consumer,Credit Card,3,110.42,0.2,265.01,38.6,3.8
+ORD-10162,2025-09-01,Electronics,North,Consumer,Debit Card,5,602.6,,3013.0,470.09,4.7
+ORD-10163,2025-07-16,Electronics,South,Corporate,UPI,2,151.27,0.1,272.29,38.2,4.5
+ORD-10164,2025-02-01,Apparel,North,Home Office,Credit Card,5,68.1,0.1,306.45,102.58,4.5
+ORD-10165,2025-06-20,Home & Kitchen,South,Home Office,Debit Card,1,126.84,0.1,114.16,25.63,5.0
+ORD-10166,2025-09-25,Books,West,Consumer,UPI,2,15.93,0.0,31.86,11.53,3.9
+ORD-10167,2025-04-30,Books,North,Consumer,UPI,2,13.17,0.0,26.34,9.68,5.0
+ORD-10168,2025-05-11,Home & Kitchen,South,Home Office,UPI,1,61.75,0.0,61.75,18.02,3.4
+ORD-10169,2025-02-10,Sports,West,Corporate,UPI,5,102.59,0.1,461.66,122.49,3.4
+ORD-10170,2025-03-16,Home & Kitchen,South,Consumer,UPI,5,43.88,0.2,175.52,33.67,4.6
+ORD-10171,2025-12-25,Apparel,South,Consumer,Credit Card,2,123.94,0.1,223.09,64.34,3.1
+ORD-10172,2025-08-15,Home & Kitchen,East,Consumer,Credit Card,5,103.97,0.1,467.86,118.36,4.5
+ORD-10173,2025-03-06,Sports,North,Consumer,Net Banking,4,214.15,0.2,685.28,104.72,
+ORD-10174,2025-06-26,Electronics,North,Consumer,UPI,5,880.05,0.1,3960.22,469.89,4.8
+ORD-10175,2025-03-12,Electronics,East,Consumer,UPI,5,182.97,0.0,914.85,138.37,4.1
+ORD-10176,2025-06-11,Home & Kitchen,South,Home Office,Credit Card,3,152.08,0.15,387.8,95.88,4.1
+ORD-10177,2025-02-23,Sports,South,Corporate,Debit Card,1,229.14,0.0,229.14,42.12,4.4
+ORD-10178,2025-08-14,Sports,North,Corporate,Credit Card,5,172.22,0.0,861.1,244.5,3.7
+ORD-10179,2025-07-28,Books,West,Consumer,Credit Card,4,23.87,0.05,90.71,32.75,3.6
+ORD-10180,2025-08-20,Sports,North,Corporate,Credit Card,5,123.46,0.2,493.84,72.94,4.4
+ORD-10181,2025-06-11,Sports,East,Corporate,UPI,5,28.62,0.0,143.1,44.47,4.1
+ORD-10182,2025-04-15,Apparel,South,Consumer,UPI,1,76.48,0.05,72.66,22.06,3.8
+ORD-10183,2025-04-02,Home & Kitchen,East,Corporate,Credit Card,3,218.74,0.0,656.22,170.35,4.0
+ORD-10184,2025-03-20,Books,North,Corporate,Credit Card,1,43.47,0.0,43.47,17.22,5.0
+ORD-10185,2025-06-06,Apparel,North,Home Office,UPI,1,19.65,0.0,19.65,7.12,3.8
+ORD-10186,2025-06-14,Home & Kitchen,South,Consumer,UPI,5,162.63,0.1,731.84,158.62,3.8
+ORD-10187,2025-09-03,Electronics,East,Home Office,UPI,5,355.38,0.15,1510.36,87.27,3.0
+ORD-10188,2025-01-20,Books,North,Consumer,Credit Card,5,41.41,0.0,207.05,77.44,4.1
+ORD-10189,2025-04-13,Home & Kitchen,South,Consumer,UPI,5,33.8,0.0,169.0,53.82,4.5
+ORD-10190,2025-11-08,Sports,South,Consumer,Net Banking,4,244.61,0.0,978.44,256.59,4.6
+ORD-10191,2025-12-01,Home & Kitchen,North,Consumer,,3,188.31,0.0,564.93,165.83,4.2
+ORD-10192,2025-12-06,Electronics,East,Consumer,Credit Card,5,211.65,0.05,1005.34,147.94,4.7
+ORD-10193,2025-04-22,Books,North,Consumer,UPI,3,10.21,0.1,27.57,9.1,4.6
+ORD-10194,2025-02-20,Electronics,South,Corporate,Credit Card,4,771.07,0.1,2775.85,500.56,4.8
+ORD-10195,2025-03-14,Electronics,North,Consumer,Credit Card,2,241.49,0.0,482.98,84.21,4.7
+ORD-10196,2025-02-18,Apparel,South,Home Office,Credit Card,4,76.51,0.05,290.74,90.62,5.0
+ORD-10197,2025-12-15,Sports,South,Consumer,Net Banking,5,239.78,0.0,1198.9,351.14,4.0
+ORD-10198,2025-11-19,Electronics,South,Corporate,UPI,4,562.61,0.0,2250.44,356.31,3.2
+ORD-10199,2025-10-23,Home & Kitchen,South,Home Office,Debit Card,3,102.46,0.2,245.9,39.87,4.5
+ORD-10200,2025-09-24,Books,West,Home Office,UPI,1,24.47,0.1,22.02,7.71,4.6
+ORD-10201,2025-05-06,Sports,South,Corporate,UPI,1,35.15,0.2,28.12,4.5,5.0
+ORD-10202,2025-06-23,Apparel,West,Corporate,Credit Card,4,126.41,0.15,429.79,121.54,4.9
+ORD-10203,2025-11-04,Electronics,North,Consumer,UPI,4,362.31,0.1,1304.32,251.41,5.0
+ORD-10204,2025-10-25,Electronics,South,Consumer,Credit Card,4,267.7,0.2,856.64,77.17,4.5
+ORD-10205,2025-07-09,Electronics,North,Consumer,UPI,5,343.12,0.05,1629.82,136.35,4.2
+ORD-10206,2025-11-02,Electronics,South,Consumer,Credit Card,3,872.21,0.0,2616.63,496.61,3.2
+ORD-10207,2025-05-07,Apparel,East,Consumer,UPI,5,25.84,0.0,129.2,45.37,4.3
+ORD-10208,2025-05-31,Electronics,West,Consumer,UPI,4,796.5,0.0,3186.0,577.63,3.7
+ORD-10209,2025-11-03,Apparel,East,Home Office,Credit Card,2,96.4,0.0,192.8,68.9,4.2
+ORD-10210,2025-05-18,Books,East,Home Office,Credit Card,5,38.71,0.0,193.55,77.25,4.1
+ORD-10211,2025-10-02,Apparel,North,Corporate,Net Banking,1,127.23,0.1,114.51,34.17,4.4
+ORD-10212,2025-06-15,Electronics,North,Corporate,Credit Card,3,776.88,0.1,2097.58,311.26,4.0
+ORD-10213,2025-04-19,Books,West,Consumer,Credit Card,5,42.91,0.05,203.82,73.12,4.7
+ORD-10214,2025-03-21,Books,North,Consumer,Credit Card,4,12.7,0.0,50.8,18.88,2.3
+ORD-10215,2025-08-10,Books,North,Corporate,UPI,5,37.44,0.1,168.48,74.25,4.2
+ORD-10216,2025-06-25,Electronics,West,Corporate,UPI,1,545.63,0.0,545.63,86.5,4.9
+ORD-10217,2025-05-15,Electronics,West,Consumer,Credit Card,3,543.93,0.0,1631.79,298.62,5.0
+ORD-10218,2025-09-29,Sports,East,Consumer,UPI,4,235.74,0.0,942.96,202.86,4.6
+ORD-10219,2025-01-01,Home & Kitchen,South,Consumer,UPI,4,214.5,0.0,858.0,243.24,5.0
+ORD-10220,2025-02-03,Home & Kitchen,West,Consumer,Credit Card,5,162.44,0.0,812.2,204.68,4.2
+ORD-10221,2025-12-18,Apparel,North,Consumer,Net Banking,3,70.54,0.15,179.88,47.08,4.1
+ORD-10222,2025-08-31,Apparel,South,Consumer,Net Banking,4,67.49,0.1,242.96,80.51,4.4
+ORD-10223,2025-07-20,Sports,South,Corporate,Credit Card,3,112.72,0.1,304.34,68.22,4.1
+ORD-10224,2025-01-06,Home & Kitchen,West,Home Office,Credit Card,5,95.51,0.0,477.55,141.86,3.6
+ORD-10225,2025-08-07,Sports,West,Consumer,Credit Card,1,113.96,0.15,96.87,12.77,3.8
+ORD-10226,2025-06-08,Electronics,East,Corporate,Credit Card,2,190.01,0.1,342.02,63.31,3.4
+ORD-10227,2025-08-07,Apparel,North,Corporate,UPI,1,23.91,0.0,23.91,7.51,4.4
+ORD-10228,2025-01-15,Apparel,South,Consumer,UPI,4,104.69,0.1,376.88,130.35,4.1
+ORD-10229,2025-07-20,Electronics,North,Corporate,UPI,2,467.94,0.05,889.09,165.06,3.9
+ORD-10230,2025-07-30,Electronics,West,Consumer,Credit Card,2,845.93,0.05,1607.27,276.96,3.7
+ORD-10231,2025-04-16,Home & Kitchen,North,Corporate,Credit Card,5,144.38,0.0,721.9,183.62,4.4
+ORD-10232,2025-01-20,Sports,North,Consumer,Net Banking,2,28.44,0.05,54.04,12.95,4.6
+ORD-10233,2025-12-21,Apparel,East,Home Office,Net Banking,1,33.12,0.0,33.12,11.12,3.4
+ORD-10234,2025-09-16,Sports,South,Home Office,Credit Card,1,69.4,0.0,69.4,18.1,3.3
+ORD-10235,2025-08-15,Books,West,Consumer,UPI,2,44.1,0.0,88.2,34.62,4.7
+ORD-10236,2025-10-07,Apparel,North,Consumer,UPI,5,40.15,0.2,160.6,30.33,3.2
+ORD-10237,2025-09-02,Books,West,Consumer,UPI,3,27.08,0.0,81.24,35.23,
+ORD-10238,2025-02-19,Electronics,North,Corporate,UPI,5,850.22,0.0,4251.1,754.85,5.0
+ORD-10239,2025-06-15,Electronics,North,Corporate,Debit Card,2,882.21,0.0,1764.42,291.93,5.0
+ORD-10240,2025-11-21,Books,South,Consumer,Credit Card,2,16.75,0.15,28.48,8.78,4.6
+ORD-10241,2025-04-16,Books,North,Corporate,Credit Card,1,9.82,0.05,9.33,3.6,4.6
+ORD-10242,2025-12-21,Electronics,East,Consumer,Net Banking,2,239.81,0.15,407.68,31.88,5.0
+ORD-10243,2025-01-24,Apparel,North,Consumer,Credit Card,3,22.28,0.0,66.84,18.87,
+ORD-10244,2025-05-01,Apparel,North,Consumer,Credit Card,5,37.44,0.0,187.2,67.81,3.8
+ORD-10245,2025-05-08,Sports,East,Consumer,UPI,2,156.46,0.05,297.27,74.49,4.7
+ORD-10246,2025-08-14,Apparel,North,Consumer,Debit Card,4,119.93,0.0,479.72,165.03,3.9
+ORD-10247,2025-03-06,Home & Kitchen,East,Consumer,UPI,4,129.76,0.15,441.18,75.25,4.9
+ORD-10248,2025-03-25,Home & Kitchen,East,Consumer,Debit Card,2,147.07,0.15,250.02,51.92,4.1
+ORD-10249,2025-08-30,Home & Kitchen,North,Home Office,UPI,5,64.36,0.05,305.71,64.52,4.2
+ORD-10250,2025-04-14,Apparel,West,Consumer,Credit Card,3,107.07,0.2,256.97,56.32,3.9
+ORD-10251,2025-11-17,Sports,North,Home Office,UPI,1,168.27,0.05,159.86,33.97,3.8
+ORD-10252,2025-11-14,Apparel,South,Corporate,Debit Card,5,114.38,0.0,571.9,214.64,
+ORD-10253,2025-04-21,Home & Kitchen,North,Corporate,Debit Card,5,210.02,0.05,997.6,243.54,4.3
+ORD-10254,2025-07-24,Electronics,West,Consumer,Credit Card,1,391.36,0.0,391.36,65.19,3.6
+ORD-10255,2025-05-02,Books,East,Corporate,Credit Card,5,11.35,0.15,48.24,18.51,4.7
+ORD-10256,2025-05-06,Books,South,Consumer,Debit Card,5,16.36,0.0,81.8,33.58,4.5
+ORD-10257,2025-09-02,Electronics,West,Consumer,Credit Card,5,461.52,0.0,2307.6,438.84,4.8
+ORD-10258,2025-04-17,Electronics,South,Consumer,Credit Card,2,857.64,0.05,1629.52,234.5,3.4
+ORD-10259,2025-02-24,Apparel,West,Consumer,Debit Card,4,58.51,0.0,234.04,77.73,3.0
+ORD-10260,2025-04-05,Electronics,East,Home Office,UPI,3,721.2,0.0,2163.6,247.53,4.1
+ORD-10261,2025-12-06,Books,West,Home Office,Credit Card,4,28.0,0.1,100.8,38.21,5.0
+ORD-10262,2025-04-05,Home & Kitchen,West,Corporate,,4,60.65,0.0,242.6,71.19,4.9
+ORD-10263,2025-05-13,Electronics,West,Consumer,Credit Card,4,370.17,0.05,1406.65,210.47,3.7
+ORD-10264,2025-08-18,Sports,North,Home Office,Debit Card,3,176.77,0.0,530.31,135.7,4.4
+ORD-10265,2025-02-06,Electronics,West,Corporate,UPI,4,644.83,0.0,2579.32,521.24,4.6
+ORD-10266,2025-04-08,Home & Kitchen,West,Consumer,Credit Card,3,109.78,0.0,329.34,76.85,3.2
+ORD-10267,2025-03-05,Electronics,East,Consumer,UPI,1,298.34,0.1,268.51,30.15,5.0
+ORD-10268,2025-12-04,Electronics,North,Corporate,Credit Card,1,683.09,0.2,546.47,25.09,4.0
+ORD-10269,2025-12-07,Electronics,West,Consumer,Credit Card,5,251.72,0.0,1258.6,293.44,4.0
+ORD-10270,2025-10-03,Electronics,North,Consumer,Credit Card,5,850.6,0.2,3402.4,361.57,4.1
+ORD-10271,2025-04-01,Electronics,South,Corporate,UPI,3,266.56,0.05,759.7,67.55,4.8
+ORD-10272,2025-08-13,Electronics,South,Consumer,Credit Card,1,203.7,0.1,183.33,15.51,3.6
+ORD-10273,2025-08-30,Apparel,North,Consumer,Credit Card,4,72.23,0.1,260.03,76.98,3.0
+ORD-10274,2025-11-14,Books,East,Consumer,UPI,1,27.22,0.1,24.5,8.23,4.3
+ORD-10275,2025-02-27,Home & Kitchen,North,Corporate,UPI,2,124.1,0.15,210.97,34.87,2.8
+ORD-10276,2025-09-26,Home & Kitchen,East,Home Office,Credit Card,2,110.15,0.05,209.28,65.58,
+ORD-10277,2025-03-12,Apparel,West,Home Office,Credit Card,1,129.4,0.05,122.93,41.1,4.9
+ORD-10278,2025-07-27,Sports,South,Corporate,Credit Card,5,136.71,0.0,683.55,187.46,4.5
+ORD-10279,2025-11-17,Sports,East,Corporate,UPI,3,134.71,0.0,404.13,96.68,4.8
+ORD-10280,2025-01-23,Electronics,North,Corporate,UPI,2,448.98,0.1,808.16,122.57,
+ORD-10281,2025-02-24,Electronics,West,Consumer,Credit Card,3,172.12,0.0,516.36,87.05,5.0
+ORD-10282,2025-10-24,Electronics,West,Consumer,Debit Card,1,582.51,0.0,582.51,99.9,3.7
+ORD-10283,2025-01-07,Home & Kitchen,North,Corporate,UPI,3,69.45,0.0,208.35,62.16,4.4
+ORD-10284,2025-09-08,Apparel,East,Corporate,Credit Card,3,88.33,0.0,264.99,79.8,3.8
+ORD-10285,2025-07-02,Home & Kitchen,South,Consumer,Credit Card,2,34.91,0.1,62.84,17.46,
+ORD-10286,2025-05-07,Electronics,South,Home Office,Credit Card,5,885.48,0.1,3984.66,539.81,4.1
+ORD-10287,2025-11-11,Home & Kitchen,East,Corporate,Credit Card,2,116.46,0.05,221.27,64.93,5.0
+ORD-10288,2025-11-06,Apparel,South,Consumer,UPI,1,118.13,0.0,118.13,37.53,3.8
+ORD-10289,2025-04-29,Electronics,East,Consumer,Credit Card,3,490.94,0.05,1399.18,178.12,5.0
+ORD-10290,2025-01-02,Books,North,Consumer,Debit Card,5,10.23,0.0,51.15,18.68,4.5
+ORD-10291,2025-02-16,Electronics,South,Consumer,UPI,2,761.33,0.1,1370.39,188.44,4.1
+ORD-10292,2025-02-09,Sports,West,Consumer,,1,175.56,0.05,166.78,39.52,4.5
+ORD-10293,2025-12-25,Electronics,North,Consumer,Debit Card,5,729.77,0.05,3466.41,489.0,4.3
+ORD-10294,2025-08-06,Sports,East,Consumer,UPI,3,122.76,,349.87,71.58,4.3
+ORD-10295,2025-09-05,Sports,North,Consumer,Net Banking,1,173.1,0.2,138.48,16.89,4.0
+ORD-10296,2025-03-26,Sports,West,Corporate,Net Banking,4,225.49,0.1,811.76,169.29,3.6
+ORD-10297,2025-11-07,Books,East,Corporate,UPI,2,31.35,0.05,59.56,21.5,3.9
+ORD-10298,2025-09-21,Books,South,Consumer,Credit Card,5,20.86,0.05,99.08,35.12,3.0
+ORD-10299,2025-10-02,Apparel,North,Consumer,UPI,2,91.19,0.0,182.38,72.3,4.6
+ORD-10300,2025-06-20,Books,South,Consumer,Credit Card,3,32.86,0.2,78.86,23.46,3.3
+ORD-10301,2025-09-12,Electronics,West,Consumer,UPI,3,869.26,0.0,2607.78,568.76,4.0
+ORD-10302,2025-07-18,Apparel,South,Consumer,UPI,2,57.65,0.0,115.3,38.51,4.5
+ORD-10303,2025-05-21,Apparel,South,Consumer,UPI,3,63.88,0.2,153.31,39.45,4.6
+ORD-10304,2025-08-05,Sports,East,Consumer,Debit Card,1,214.91,0.1,193.42,40.3,2.9
+ORD-10305,2025-04-29,Apparel,South,Home Office,Credit Card,4,73.16,0.0,292.64,87.52,4.0
+ORD-10306,2025-12-14,Home & Kitchen,South,Consumer,UPI,4,168.63,0.0,674.52,217.77,4.4
+ORD-10307,2025-09-19,Apparel,South,Corporate,Credit Card,5,67.87,0.0,339.35,117.4,4.1
+ORD-10308,2025-09-27,Home & Kitchen,North,Consumer,Debit Card,2,67.02,0.05,127.34,35.32,5.0
+ORD-10309,2025-09-19,Electronics,East,Consumer,UPI,2,701.26,0.0,1402.52,220.81,
+ORD-10310,2025-06-13,Apparel,West,Home Office,Credit Card,3,30.08,0.2,72.19,17.69,2.8
+ORD-10311,2025-12-13,Home & Kitchen,West,Consumer,UPI,4,63.72,0.2,203.9,31.4,4.6
+ORD-10312,2025-03-17,Electronics,West,Corporate,Credit Card,5,608.92,0.05,2892.37,555.57,
+ORD-10313,2025-07-27,Home & Kitchen,South,Home Office,UPI,1,170.72,0.1,153.65,36.77,3.0
+ORD-10314,2025-01-26,Home & Kitchen,South,Corporate,UPI,2,199.46,0.0,398.92,116.09,4.0
+ORD-10315,2025-04-18,Home & Kitchen,East,Consumer,UPI,2,78.15,0.0,156.3,50.13,4.9
+ORD-10316,2025-07-29,Home & Kitchen,West,Consumer,UPI,2,46.59,0.1,83.86,22.2,3.3
+ORD-10317,2025-06-28,Books,East,Consumer,Debit Card,3,43.37,0.0,130.11,55.03,5.0
+ORD-10318,2025-12-10,Home & Kitchen,South,Consumer,Debit Card,5,55.11,0.0,275.55,65.4,3.6
+ORD-10319,2025-08-13,Sports,East,Consumer,UPI,1,67.44,0.0,67.44,16.13,4.2
+ORD-10320,2025-05-31,Sports,West,Home Office,UPI,5,89.92,0.0,449.6,103.36,3.3
+ORD-10321,2025-06-05,Apparel,West,Corporate,UPI,4,75.88,0.05,288.34,100.0,4.1
+ORD-10322,2025-08-12,Home & Kitchen,West,Consumer,Debit Card,4,197.15,0.1,709.74,166.87,4.0
+ORD-10323,2025-10-16,Apparel,South,Consumer,Debit Card,4,102.46,0.15,348.36,81.27,3.1
+ORD-10324,2025-04-11,Sports,North,Corporate,Credit Card,1,189.96,0.1,170.96,34.93,5.0
+ORD-10325,2025-08-02,Apparel,South,Home Office,Credit Card,4,35.15,0.15,119.51,27.51,3.8
+ORD-10326,2025-07-29,Books,South,Consumer,Credit Card,2,21.23,0.05,40.34,15.06,3.8
+ORD-10327,2025-01-04,Apparel,West,Consumer,Credit Card,3,70.02,0.15,178.55,40.23,4.7
+ORD-10328,2025-11-30,Apparel,South,Home Office,UPI,4,31.95,0.05,121.41,41.38,5.0
+ORD-10329,2025-07-27,Home & Kitchen,South,Home Office,Credit Card,4,78.32,0.0,313.28,91.27,4.8
+ORD-10330,2025-03-30,Books,South,Home Office,UPI,2,19.41,0.2,31.06,11.1,3.3
+ORD-10331,2025-08-20,Electronics,East,Consumer,Credit Card,2,219.28,0.0,438.56,90.1,4.2
+ORD-10332,2025-09-05,Books,South,Consumer,Credit Card,3,28.36,0.0,85.08,32.95,2.9
+ORD-10333,2025-12-01,Sports,North,Consumer,UPI,1,189.21,0.0,189.21,53.84,4.7
+ORD-10334,2025-01-13,Electronics,West,Consumer,UPI,4,174.55,0.0,698.2,96.4,3.0
+ORD-10335,2025-06-01,Apparel,South,Home Office,UPI,1,70.33,0.0,70.33,22.58,3.6
+ORD-10336,2025-03-07,Electronics,South,Consumer,Debit Card,3,730.12,0.05,2080.84,343.33,4.1
+ORD-10337,2025-07-29,Books,North,Corporate,Net Banking,4,35.68,0.15,121.31,31.57,4.4
+ORD-10338,2025-07-03,Electronics,East,Home Office,UPI,1,755.76,0.0,755.76,135.19,3.9
+ORD-10339,2025-06-23,Sports,East,Home Office,Credit Card,5,127.58,0.05,606.0,123.86,5.0
+ORD-10340,2025-12-25,Electronics,West,Corporate,Credit Card,2,760.03,0.0,1520.06,278.23,4.6
+ORD-10341,2025-07-14,Sports,North,Home Office,Net Banking,1,77.78,0.15,66.11,10.09,4.5
+ORD-10342,2025-05-31,Books,West,Consumer,UPI,4,21.35,0.0,85.4,35.25,3.3
+ORD-10343,2025-01-25,Apparel,East,Consumer,Debit Card,3,35.28,0.0,105.84,37.11,5.0
+ORD-10344,2025-04-16,Books,South,Consumer,UPI,4,25.3,0.05,96.14,40.09,3.6
+ORD-10345,2025-11-24,Books,North,Home Office,Credit Card,4,22.51,0.1,81.04,28.38,5.0
+ORD-10346,2025-06-14,Sports,South,Home Office,UPI,3,77.82,0.1,210.11,39.28,5.0
+ORD-10347,2025-11-29,Home & Kitchen,West,Consumer,Debit Card,5,171.6,0.05,815.1,201.81,4.4
+ORD-10348,2025-07-14,Apparel,South,Consumer,Debit Card,2,51.09,0.1,91.96,23.88,4.8
+ORD-10349,2025-07-20,Electronics,South,Consumer,Credit Card,3,332.79,0.0,998.37,191.87,2.1
+ORD-10350,2025-06-06,Apparel,East,Consumer,UPI,1,30.05,0.0,30.05,11.05,4.0
+ORD-10351,2025-07-23,Electronics,West,Home Office,Credit Card,4,462.28,0.0,1849.12,469.82,4.8
+ORD-10352,2025-01-25,Apparel,East,Consumer,Net Banking,2,49.84,0.0,99.68,33.03,4.7
+ORD-10353,2025-01-22,Apparel,East,Corporate,Credit Card,4,57.47,0.0,229.88,78.61,3.3
+ORD-10354,2025-06-23,Apparel,North,Corporate,UPI,5,42.14,0.05,200.16,61.59,3.9
+ORD-10355,2025-08-07,Apparel,West,Consumer,Credit Card,5,102.76,0.0,513.8,183.1,2.5
+ORD-10356,2025-07-21,Books,North,Consumer,UPI,5,42.41,0.05,201.45,77.85,4.4
+ORD-10357,2025-06-06,Books,North,Home Office,UPI,1,26.42,0.05,25.1,9.37,2.9
+ORD-10358,2025-04-18,Apparel,West,Corporate,Credit Card,1,88.94,0.1,80.05,26.62,4.8
+ORD-10359,2025-09-16,Apparel,North,Consumer,Debit Card,5,114.72,0.1,516.24,145.32,4.9
+ORD-10360,2025-08-09,Sports,North,Consumer,Debit Card,2,259.72,0.0,519.44,150.42,3.8
+ORD-10361,2025-01-18,Electronics,East,Home Office,Debit Card,1,598.54,0.0,598.54,117.41,4.4
+ORD-10362,2025-06-15,Electronics,South,Corporate,Credit Card,2,814.03,0.05,1546.66,239.17,4.0
+ORD-10363,2025-09-17,Electronics,North,Corporate,Debit Card,5,828.71,0.05,3936.37,572.95,4.3
+ORD-10364,2025-10-14,Apparel,East,Corporate,UPI,2,106.02,0.0,212.04,89.65,3.4
+ORD-10365,2025-04-15,Home & Kitchen,East,Home Office,UPI,1,114.88,0.0,114.88,29.35,4.5
+ORD-10366,2025-12-04,Books,West,Consumer,UPI,4,11.0,0.1,39.6,14.21,3.0
+ORD-10367,2025-08-26,Apparel,North,Corporate,UPI,1,16.82,0.1,15.14,4.2,2.9
+ORD-10368,2025-06-09,Home & Kitchen,East,Consumer,Credit Card,2,118.05,0.0,236.1,78.76,4.0
+ORD-10369,2025-08-17,Sports,West,Corporate,UPI,1,138.64,0.05,131.71,34.46,4.0
+ORD-10370,2025-11-15,Books,North,Home Office,,4,23.07,0.15,78.44,23.9,4.3
+ORD-10371,2025-03-24,Home & Kitchen,North,Home Office,Credit Card,3,135.79,0.0,407.37,120.33,3.7
+ORD-10372,2025-02-24,Home & Kitchen,North,Consumer,Credit Card,5,132.67,0.15,563.85,119.95,5.0
+ORD-10373,2025-06-10,Home & Kitchen,South,Corporate,Credit Card,2,188.14,0.0,376.28,99.53,4.2
+ORD-10374,2025-01-31,Electronics,North,Home Office,Debit Card,2,204.75,0.05,389.02,69.15,4.3
+ORD-10375,2025-11-02,Electronics,East,Home Office,UPI,1,295.64,0.05,280.86,46.81,4.2
+ORD-10376,2025-12-21,Sports,West,Corporate,Credit Card,2,210.32,0.0,420.64,112.09,4.8
+ORD-10377,2025-08-10,Home & Kitchen,North,Consumer,Debit Card,3,190.33,0.15,485.34,98.88,4.5
+ORD-10378,2025-12-24,Home & Kitchen,East,Consumer,Net Banking,1,218.99,0.05,208.04,55.74,4.4
+ORD-10379,2025-01-26,Books,North,Home Office,Debit Card,3,40.3,0.2,96.72,29.68,4.6
+ORD-10380,2025-08-19,Apparel,North,Corporate,Debit Card,5,117.34,0.0,586.7,206.39,2.9
+ORD-10381,2025-06-11,Sports,East,Corporate,Net Banking,4,95.44,0.15,324.5,53.79,2.9
+ORD-10382,2025-04-12,Books,South,Corporate,UPI,4,22.86,0.2,73.15,25.66,4.1
+ORD-10383,2025-04-24,Apparel,West,Consumer,Net Banking,5,45.83,0.05,217.69,63.89,4.0
+ORD-10384,2025-07-18,Home & Kitchen,South,Consumer,Net Banking,4,143.23,0.0,572.92,167.77,4.5
+ORD-10385,2025-08-23,Sports,North,Corporate,Credit Card,4,245.31,0.1,883.12,176.97,4.1
+ORD-10386,2025-03-01,Books,South,Consumer,Debit Card,5,20.75,0.05,98.56,42.16,4.5
+ORD-10387,2025-08-13,Sports,North,Corporate,Debit Card,1,153.68,0.2,122.94,16.34,3.3
+ORD-10388,2025-12-05,Electronics,West,Corporate,Debit Card,5,351.11,0.05,1667.77,221.72,4.1
+ORD-10389,2025-01-04,Sports,East,Home Office,Debit Card,2,60.75,0.0,121.5,28.06,3.2
+ORD-10390,2025-11-17,Apparel,South,Consumer,UPI,4,37.45,0.0,149.8,53.88,4.4
+ORD-10391,2025-08-10,Electronics,South,Corporate,UPI,5,165.2,0.1,743.4,66.02,2.9
+ORD-10392,2025-05-05,Apparel,East,Consumer,UPI,3,124.17,0.2,298.01,70.22,4.3
+ORD-10393,2025-09-26,Books,West,Consumer,Debit Card,1,22.91,0.0,22.91,7.68,3.1
+ORD-10394,2025-08-14,Electronics,North,Consumer,Debit Card,2,770.61,0.1,1387.1,190.33,3.9
+ORD-10395,2025-10-08,Apparel,North,Consumer,Debit Card,3,93.35,0.2,224.04,52.65,4.7
+ORD-10396,2025-01-30,Books,North,Home Office,UPI,5,15.1,0.0,75.5,26.83,4.2
+ORD-10397,2025-01-22,Home & Kitchen,South,Home Office,Net Banking,5,59.22,0.0,296.1,92.55,3.0
+ORD-10398,2025-08-23,Apparel,South,Consumer,Credit Card,3,108.38,0.1,292.63,76.31,3.7
+ORD-10399,2025-04-21,Apparel,North,Home Office,Net Banking,5,45.44,0.1,204.48,66.23,3.1
+ORD-10400,2025-03-28,Home & Kitchen,South,Consumer,Credit Card,3,203.09,0.0,609.27,157.78,
+ORD-10401,2025-06-03,Sports,South,Corporate,UPI,3,53.61,0.15,136.71,31.86,4.2
+ORD-10402,2025-09-22,Books,North,Home Office,Credit Card,5,33.08,0.05,157.13,62.46,4.5
+ORD-10403,2025-03-07,Electronics,West,Corporate,UPI,4,755.29,0.15,2567.99,191.98,4.4
+ORD-10404,2025-12-22,Sports,East,Consumer,UPI,3,76.46,0.15,194.97,30.71,4.5
+ORD-10405,2025-06-03,Sports,South,Consumer,Credit Card,3,86.29,0.15,220.04,44.7,4.1
+ORD-10406,2025-02-24,Home & Kitchen,South,Consumer,UPI,4,213.08,0.05,809.7,200.1,3.9
+ORD-10407,2025-01-26,Books,South,Home Office,Debit Card,4,17.79,0.0,71.16,28.1,3.4
+ORD-10408,2025-11-09,Electronics,West,Corporate,Credit Card,3,455.37,0.05,1297.8,250.69,3.8
+ORD-10409,2025-02-11,Sports,East,Consumer,UPI,1,123.8,0.0,123.8,29.41,3.2
+ORD-10410,2025-06-02,Apparel,South,Consumer,Credit Card,1,44.1,0.1,39.69,12.02,3.6
+ORD-10411,2025-09-02,Apparel,West,Home Office,Credit Card,1,104.22,0.0,104.22,39.46,4.2
+ORD-10412,2025-07-07,Electronics,West,Consumer,Credit Card,3,722.04,0.05,2057.81,368.91,4.0
+ORD-10413,2025-04-06,Sports,West,Corporate,UPI,4,110.8,0.0,443.2,113.11,5.0
+ORD-10414,2025-02-09,Electronics,North,Corporate,Debit Card,5,771.4,0.0,3857.0,660.83,3.2
+ORD-10415,2025-09-17,Home & Kitchen,North,Consumer,UPI,2,66.55,0.0,133.1,30.32,4.0
+ORD-10416,2025-06-28,Electronics,East,Consumer,Debit Card,4,123.36,0.1,444.1,43.66,3.2
+ORD-10417,2025-01-18,Books,South,Consumer,UPI,4,29.13,0.1,104.87,37.71,3.8
+ORD-10418,2025-03-08,Electronics,East,Consumer,Debit Card,1,895.38,0.0,895.38,157.46,3.9
+ORD-10419,2025-07-25,Sports,West,Corporate,Net Banking,2,29.27,0.15,49.76,9.32,4.6
+ORD-10420,2025-03-03,Apparel,South,Corporate,UPI,2,38.92,0.15,66.16,20.26,3.8
+ORD-10421,2025-05-23,Electronics,South,Consumer,Credit Card,5,524.75,0.0,2623.75,378.82,4.0
+ORD-10422,2025-02-15,Electronics,South,Consumer,Credit Card,5,751.75,0.1,3382.88,415.81,3.8
+ORD-10423,2025-10-18,Electronics,North,Consumer,UPI,5,189.45,0.05,899.89,144.58,3.2
+ORD-10424,2025-08-19,Apparel,East,Consumer,UPI,3,60.45,0.0,181.35,59.64,3.7
+ORD-10425,2025-10-14,Books,East,Corporate,Credit Card,3,35.64,0.05,101.57,42.45,3.9
+ORD-10426,2025-01-20,Electronics,South,Corporate,Debit Card,2,409.8,0.0,819.6,169.87,4.1
+ORD-10427,2025-05-18,Sports,East,Corporate,Net Banking,4,65.32,0.15,222.09,43.02,4.5
+ORD-10428,2025-04-08,Electronics,South,Consumer,Credit Card,1,272.49,0.2,217.99,29.17,3.9
+ORD-10429,2025-08-16,Books,East,Corporate,Credit Card,2,23.17,0.15,39.39,11.03,3.9
+ORD-10430,2025-10-27,Sports,North,Consumer,Credit Card,1,135.06,0.05,128.31,30.12,3.0
+ORD-10431,2025-03-25,Books,East,Home Office,UPI,3,39.89,0.05,113.69,43.88,4.5
+ORD-10432,2025-10-08,Books,East,Corporate,Debit Card,2,31.76,0.2,50.82,13.85,3.6
+ORD-10433,2025-07-31,Books,North,Home Office,UPI,1,33.54,0.0,33.54,13.72,4.6
+ORD-10434,2025-10-28,Electronics,East,Consumer,Credit Card,2,886.73,0.0,1773.46,260.35,5.0
+ORD-10435,2025-01-30,Electronics,West,Consumer,UPI,5,441.24,0.05,2095.89,368.28,4.0
+ORD-10436,2025-12-28,Electronics,North,Corporate,Credit Card,3,434.62,0.0,1303.86,276.07,3.4
+ORD-10437,2025-06-08,Apparel,East,Consumer,,5,121.18,0.0,605.9,217.02,4.1
+ORD-10438,2025-04-13,Books,West,Corporate,UPI,5,17.1,0.0,85.5,29.45,4.3
+ORD-10439,2025-03-08,Apparel,West,Consumer,UPI,5,98.93,0.05,469.92,139.09,3.9
+ORD-10440,2025-12-26,Sports,South,Home Office,UPI,2,201.1,0.0,402.2,111.39,3.7
+ORD-10441,2025-11-19,Electronics,East,Consumer,Debit Card,5,196.27,0.0,981.35,177.27,4.5
+ORD-10442,2025-02-17,Books,West,Home Office,Credit Card,5,25.32,0.0,126.6,40.41,4.4
+ORD-10443,2025-06-12,Electronics,East,Consumer,Debit Card,5,276.44,0.0,1382.2,300.33,3.9
+ORD-10444,2025-09-25,Home & Kitchen,North,Consumer,Credit Card,2,61.15,0.15,103.96,21.74,3.0
+ORD-10445,2025-08-04,Books,North,Consumer,Credit Card,2,25.16,0.0,50.32,18.89,4.4
+ORD-10446,2025-03-10,Sports,West,Consumer,Debit Card,3,89.46,0.1,241.54,57.93,3.6
+ORD-10447,2025-05-12,Apparel,South,Home Office,UPI,5,106.55,0.1,479.48,134.1,4.2
+ORD-10448,2025-05-15,Electronics,North,Home Office,Credit Card,5,827.93,0.0,4139.65,659.64,4.2
+ORD-10449,2025-04-16,Apparel,South,Home Office,UPI,3,107.31,0.15,273.64,78.19,2.9
+ORD-10450,2025-12-17,Electronics,East,Home Office,UPI,1,327.5,0.1,294.75,54.07,4.2
+ORD-10451,2025-03-16,Sports,South,Corporate,Net Banking,3,85.79,0.05,244.5,69.37,4.4
+ORD-10452,2025-09-15,Books,West,Consumer,UPI,4,17.42,0.0,69.68,28.62,4.5
+ORD-10453,2025-11-29,Electronics,East,Home Office,Credit Card,3,225.33,0.0,675.99,131.06,4.2
+ORD-10454,2025-10-18,Electronics,West,Consumer,UPI,2,856.16,0.2,1369.86,142.12,2.8
+ORD-10455,2025-10-19,Electronics,West,Home Office,Credit Card,2,433.6,0.1,780.48,72.03,4.9
+ORD-10456,2025-02-27,Sports,North,Consumer,Credit Card,1,73.93,0.2,59.14,10.61,4.4
+ORD-10457,2025-02-18,Apparel,East,Corporate,UPI,2,112.37,0.15,191.03,48.33,3.3
+ORD-10458,2025-10-13,Books,North,Consumer,Debit Card,4,22.77,0.0,91.08,37.3,3.6
+ORD-10459,2025-09-30,Apparel,West,Consumer,Credit Card,2,19.04,0.1,34.27,10.05,4.3
+ORD-10460,2025-09-28,Apparel,North,Consumer,Debit Card,5,33.62,0.05,159.7,54.3,4.5
+ORD-10461,2025-06-02,Electronics,East,Consumer,UPI,1,618.62,0.1,556.76,74.35,3.8
+ORD-10462,2025-07-11,Sports,West,Consumer,Debit Card,3,207.9,0.0,623.7,104.66,4.6
+ORD-10463,2025-01-06,Home & Kitchen,North,Consumer,Credit Card,3,66.13,0.0,198.39,56.61,2.9
+ORD-10464,2025-04-17,Apparel,West,Consumer,UPI,5,120.5,0.1,542.25,173.12,3.4
+ORD-10465,2025-07-12,Books,North,Corporate,Credit Card,5,39.49,0.1,177.7,64.57,2.8
+ORD-10466,2025-02-15,Apparel,South,Consumer,Credit Card,3,112.56,0.1,303.91,90.24,3.5
+ORD-10467,2025-02-17,Sports,South,Home Office,Credit Card,4,74.64,0.0,298.56,92.33,5.0
+ORD-10468,2025-01-17,Electronics,South,Consumer,Credit Card,4,159.42,0.0,637.68,120.74,
+ORD-10469,2025-03-18,Apparel,East,Corporate,Credit Card,3,114.75,0.2,275.4,72.47,4.3
+ORD-10470,2025-12-29,Home & Kitchen,West,Consumer,Credit Card,1,84.63,0.05,80.4,23.02,3.7
+ORD-10471,2025-09-12,Apparel,South,Consumer,Net Banking,3,86.18,0.05,245.61,82.49,4.0
+ORD-10472,2025-12-13,Electronics,East,Corporate,Debit Card,2,712.77,0.05,1354.26,173.43,4.4
+ORD-10473,2025-04-04,Electronics,West,Corporate,Credit Card,3,220.07,0.05,627.2,51.34,3.1
+ORD-10474,2025-08-07,Home & Kitchen,West,Consumer,Net Banking,4,177.26,0.05,673.59,162.12,3.7
+ORD-10475,2025-11-22,Home & Kitchen,North,Consumer,Credit Card,2,208.01,0.05,395.22,109.8,5.0
+ORD-10476,2025-05-09,Home & Kitchen,West,Consumer,UPI,2,167.03,0.15,283.95,55.2,3.4
+ORD-10477,2025-08-28,Apparel,North,Consumer,Debit Card,5,65.74,0.15,279.4,83.55,3.6
+ORD-10478,2025-09-10,Apparel,East,Consumer,UPI,2,115.82,0.2,185.31,47.15,4.1
+ORD-10479,2025-10-31,Home & Kitchen,East,Corporate,,1,127.85,0.05,121.46,35.67,4.3
+ORD-10480,2025-12-20,Home & Kitchen,West,Consumer,UPI,4,170.23,0.05,646.87,159.22,3.7
+ORD-10481,2025-08-13,Electronics,North,Corporate,UPI,4,759.99,0.1,2735.96,394.06,4.2
+ORD-10482,2025-08-01,Apparel,North,Consumer,UPI,5,101.18,0.15,430.02,124.78,4.5
+ORD-10483,2025-11-14,Home & Kitchen,East,Consumer,UPI,4,81.13,0.05,308.29,92.5,5.0
+ORD-10484,2025-09-07,Electronics,North,Consumer,UPI,5,211.92,0.1,953.64,75.15,4.0
+ORD-10485,2025-05-13,Home & Kitchen,South,Consumer,Credit Card,3,71.48,0.1,193.0,41.74,4.1
+ORD-10486,2025-08-19,Apparel,East,Consumer,UPI,2,72.83,0.1,131.09,42.66,5.0
+ORD-10487,2025-07-20,Electronics,East,Home Office,Credit Card,5,514.12,0.1,2313.54,408.06,3.7
+ORD-10488,2025-03-25,Apparel,North,Corporate,Debit Card,2,82.0,0.0,164.0,58.58,3.2
+ORD-10489,2025-07-08,Apparel,South,Consumer,Debit Card,2,60.44,0.05,114.84,36.31,4.3
+ORD-10490,2025-08-16,Books,West,Consumer,UPI,5,37.11,0.05,176.27,70.1,4.8
+ORD-10491,2025-11-26,Apparel,South,Home Office,Debit Card,5,120.01,0.0,600.05,225.66,4.3
+ORD-10492,2025-07-31,Apparel,North,Consumer,Credit Card,2,43.37,0.15,73.73,19.48,4.0
+ORD-10493,2025-03-02,Home & Kitchen,North,Consumer,Credit Card,4,168.62,0.1,607.03,145.63,3.2
+ORD-10494,2025-12-27,Books,South,Home Office,UPI,5,33.08,0.0,165.4,72.02,4.1
+ORD-10495,2025-07-30,Apparel,West,Consumer,UPI,4,75.16,0.15,255.54,84.77,4.9
+ORD-10496,2025-04-15,Home & Kitchen,South,Consumer,Debit Card,1,61.76,0.1,55.58,14.02,3.3
+ORD-10497,2025-10-03,Apparel,North,Consumer,Net Banking,4,106.45,0.1,383.22,115.47,3.9
+ORD-10498,2025-05-21,Home & Kitchen,South,Corporate,UPI,1,212.32,0.0,212.32,59.11,3.8
+ORD-10499,2025-05-16,Apparel,North,Consumer,UPI,5,98.01,0.15,416.54,121.51,3.6
+ORD-10500,2025-11-03,Books,North,Corporate,UPI,1,41.96,0.05,39.86,14.81,4.3
+ORD-10501,2025-11-13,Sports,West,Consumer,Credit Card,5,256.2,0.05,1216.95,292.91,4.4
+ORD-10502,2025-07-11,Sports,East,Consumer,Credit Card,1,104.49,0.0,104.49,23.85,4.4
+ORD-10503,2025-05-17,Apparel,North,Consumer,Net Banking,3,88.4,0.1,238.68,80.89,3.5
+ORD-10504,2025-11-12,Apparel,South,Corporate,Debit Card,2,69.5,0.1,125.1,33.25,3.0
+ORD-10505,2025-03-05,Books,North,Consumer,Net Banking,5,44.51,0.05,211.42,76.54,4.3
+ORD-10506,2025-09-30,Home & Kitchen,North,Corporate,Credit Card,2,43.29,0.05,82.25,21.21,3.8
+ORD-10507,2025-08-02,Books,East,Consumer,Credit Card,4,23.26,0.15,79.08,30.42,5.0
+ORD-10508,2025-11-08,Apparel,South,Consumer,UPI,1,115.69,0.1,104.12,29.92,5.0
+ORD-10509,2025-06-03,Electronics,East,Consumer,Net Banking,3,341.56,0.0,1024.68,163.97,5.0
+ORD-10510,2025-10-31,Electronics,West,Consumer,Credit Card,5,734.48,0.2,2937.92,186.49,3.5
+ORD-10511,2025-01-06,Sports,North,Consumer,Credit Card,5,111.87,0.1,503.42,130.77,4.5
+ORD-10512,2025-10-04,Electronics,West,Corporate,Credit Card,2,884.38,0.2,1415.01,-6.18,4.7
+ORD-10513,2025-01-26,Home & Kitchen,South,Home Office,Debit Card,2,197.29,0.2,315.66,47.32,4.6
+ORD-10514,2025-08-23,Home & Kitchen,North,Corporate,Debit Card,3,83.76,0.15,213.59,61.29,3.9
+ORD-10515,2025-03-13,Electronics,West,Corporate,UPI,3,720.75,0.1,1946.02,287.48,4.9
+ORD-10516,2025-12-18,Home & Kitchen,North,Consumer,Credit Card,3,90.69,0.1,244.86,48.19,4.1
+ORD-10517,2025-10-08,Books,East,Corporate,UPI,1,30.44,0.0,30.44,12.14,4.2
+ORD-10518,2025-02-08,Electronics,East,Consumer,UPI,4,633.61,0.05,2407.72,378.07,3.1
+ORD-10519,2025-11-22,Books,North,Corporate,Credit Card,2,38.7,0.1,69.66,26.15,4.5
+ORD-10520,2025-04-02,Sports,West,Home Office,Credit Card,2,25.87,0.05,49.15,14.26,3.9
+ORD-10521,2025-07-19,Home & Kitchen,North,Consumer,UPI,5,67.93,0.15,288.7,62.55,4.4
+ORD-10522,2025-02-01,Electronics,West,Home Office,Credit Card,4,675.3,0.0,2701.2,442.47,4.3
+ORD-10523,2025-02-08,Apparel,North,Home Office,Net Banking,2,79.81,0.0,159.62,59.64,4.2
+ORD-10524,2025-03-30,Electronics,North,Consumer,UPI,5,506.57,0.05,2406.21,322.56,4.1
+ORD-10525,2025-07-15,Home & Kitchen,South,Home Office,UPI,2,35.77,0.05,67.96,15.22,4.6
+ORD-10526,2025-07-18,Sports,West,Consumer,UPI,3,103.59,0.0,310.77,64.39,4.0
+ORD-10527,2025-11-09,Sports,North,Consumer,UPI,2,227.62,0.0,455.24,96.99,3.2
+ORD-10528,2025-03-02,Books,West,Consumer,Credit Card,1,9.14,0.15,7.77,2.32,4.5
+ORD-10529,2025-10-01,Home & Kitchen,North,Corporate,UPI,3,102.31,0.05,291.58,64.05,3.6
+ORD-10530,2025-01-03,Books,South,Consumer,Credit Card,3,42.97,0.0,128.91,52.78,3.2
+ORD-10531,2025-04-17,Books,South,Home Office,UPI,5,9.88,0.0,49.4,17.98,3.4
+ORD-10532,2025-03-05,Home & Kitchen,North,Consumer,UPI,2,171.19,0.05,325.26,52.27,4.3
+ORD-10533,2025-02-15,Apparel,West,Consumer,UPI,5,44.63,0.0,223.15,71.11,4.0
+ORD-10534,2025-08-02,Electronics,South,Corporate,UPI,4,795.95,0.1,2865.42,331.94,2.7
+ORD-10535,2025-11-25,Electronics,East,Consumer,Credit Card,1,701.93,0.1,631.74,70.65,
+ORD-10536,2025-09-01,Apparel,East,Corporate,UPI,4,116.86,0.0,467.44,184.91,4.9
+ORD-10537,2025-11-08,Electronics,South,Consumer,Credit Card,3,288.42,0.05,822.0,112.28,3.8
+ORD-10538,2025-08-04,Electronics,East,Home Office,Net Banking,2,534.41,0.0,1068.82,220.63,4.0
+ORD-10539,2025-01-20,Books,West,Corporate,UPI,3,36.83,0.0,110.49,44.13,4.8
+ORD-10540,2025-05-07,Sports,East,Consumer,Debit Card,2,78.97,0.15,134.25,24.67,4.6
+ORD-10541,2025-10-28,Apparel,South,Consumer,UPI,4,41.54,0.05,157.85,47.35,4.8
+ORD-10542,2025-01-17,Books,East,Consumer,Debit Card,3,9.01,0.15,22.98,7.43,2.3
+ORD-10543,2025-02-05,Sports,East,Home Office,Credit Card,3,250.04,0.0,750.12,177.81,5.0
+ORD-10544,2025-11-01,Electronics,South,Corporate,Credit Card,2,673.81,0.0,1347.62,249.45,4.5
+ORD-10545,2025-01-24,Apparel,East,Consumer,Credit Card,2,88.09,0.05,167.37,53.21,5.0
+ORD-10546,2025-12-17,Home & Kitchen,South,Consumer,Credit Card,3,170.08,0.05,484.73,109.87,3.6
+ORD-10547,2025-10-04,Electronics,East,Home Office,Net Banking,3,534.66,0.2,1283.18,140.84,3.0
+ORD-10548,2025-08-31,Books,West,Consumer,UPI,2,25.62,0.0,51.24,21.15,4.1
+ORD-10549,2025-07-15,Home & Kitchen,West,Corporate,UPI,3,112.66,0.15,287.28,55.03,3.9
+ORD-10550,2025-02-02,Apparel,West,Corporate,UPI,2,88.65,0.15,150.71,42.1,4.5
+ORD-10551,2025-06-01,Electronics,East,Consumer,UPI,3,277.2,0.05,790.02,120.47,4.8
+ORD-10552,2025-10-22,Electronics,East,Consumer,UPI,1,812.69,0.0,812.69,125.13,4.0
+ORD-10553,2025-11-26,Sports,North,Consumer,Debit Card,3,214.82,0.05,612.24,145.17,3.9
+ORD-10554,2025-06-13,Electronics,South,Consumer,UPI,4,392.66,0.0,1570.64,253.45,4.4
+ORD-10555,2025-11-03,Electronics,North,Home Office,Debit Card,5,571.32,0.1,2570.94,261.34,3.9
+ORD-10556,2025-10-11,Home & Kitchen,North,Corporate,Credit Card,4,52.5,0.05,199.5,41.16,3.9
+ORD-10557,2025-01-22,Apparel,West,Home Office,Net Banking,4,126.82,0.2,405.82,97.09,4.8
+ORD-10558,2025-08-15,Apparel,West,Consumer,Credit Card,1,118.83,0.1,106.95,33.9,4.9
+ORD-10559,2025-08-13,Apparel,South,Consumer,UPI,2,121.02,0.05,229.94,69.94,4.8
+ORD-10560,2025-07-18,Electronics,North,Corporate,Debit Card,4,379.09,0.1,1364.72,280.62,4.0
+ORD-10561,2025-10-09,Home & Kitchen,East,Consumer,Credit Card,5,57.98,0.05,275.4,77.54,2.7
+ORD-10562,2025-11-21,Sports,South,Consumer,Credit Card,3,70.83,0.15,180.62,40.48,4.0
+ORD-10563,2025-07-20,Apparel,West,Consumer,UPI,5,25.35,0.0,126.75,47.39,3.6
+ORD-10564,2025-04-27,Apparel,West,Corporate,UPI,2,28.81,0.2,46.1,14.09,4.0
+ORD-10565,2025-12-25,Apparel,South,Corporate,Net Banking,1,23.2,0.15,19.72,4.96,3.7
+ORD-10566,2025-12-18,Books,North,Consumer,Debit Card,1,44.62,0.15,37.93,9.41,4.1
+ORD-10567,2025-09-08,Electronics,North,Home Office,UPI,3,177.76,0.05,506.62,71.75,3.4
+ORD-10568,2025-08-22,Home & Kitchen,North,Consumer,,4,50.85,0.15,172.89,38.34,3.3
+ORD-10569,2025-02-08,Apparel,South,Consumer,UPI,2,110.13,0.0,220.26,78.09,4.9
+ORD-10570,2025-05-27,Home & Kitchen,North,Consumer,Debit Card,4,138.15,0.1,497.34,118.5,3.5
+ORD-10571,2025-03-14,Sports,North,Corporate,Credit Card,4,205.86,0.0,823.44,246.73,4.1
+ORD-10572,2025-07-07,Apparel,North,Consumer,UPI,2,87.55,0.0,175.1,63.29,4.7
+ORD-10573,2025-10-29,Books,North,Consumer,Credit Card,2,40.64,0.05,77.22,30.81,4.7
+ORD-10574,2025-03-23,Sports,East,Consumer,Credit Card,4,173.23,0.0,692.92,160.63,4.6
+ORD-10575,2025-12-30,Apparel,North,Corporate,UPI,4,75.04,0.0,300.16,95.19,4.3
+ORD-10576,2025-02-17,Sports,West,Corporate,Credit Card,1,191.06,0.15,162.4,37.91,4.6
+ORD-10577,2025-02-05,Apparel,North,Consumer,UPI,2,66.45,0.0,132.9,46.92,5.0
+ORD-10578,2025-12-22,Sports,North,Home Office,UPI,3,103.06,0.1,278.26,53.23,4.4
+ORD-10579,2025-02-06,Home & Kitchen,North,Consumer,Credit Card,3,116.19,0.0,348.57,91.1,2.9
+ORD-10580,2025-09-26,Apparel,East,Consumer,UPI,1,34.52,0.1,31.07,8.72,3.8
+ORD-10581,2025-10-06,Apparel,North,Corporate,UPI,5,106.61,0.1,479.74,133.72,4.6
+ORD-10582,2025-05-01,Electronics,South,Corporate,Debit Card,2,323.35,0.05,614.36,71.58,3.7
+ORD-10583,2025-01-24,Home & Kitchen,North,Consumer,Credit Card,2,54.94,0.1,98.89,18.29,5.0
+ORD-10584,2025-04-23,Sports,West,Corporate,Net Banking,1,79.12,0.15,67.25,12.05,4.1
+ORD-10585,2025-01-26,Apparel,North,Consumer,Debit Card,5,111.84,0.15,475.32,122.26,4.2
+ORD-10586,2025-09-03,Electronics,South,Corporate,UPI,2,377.56,0.0,755.12,161.0,4.8
+ORD-10587,2025-11-21,Home & Kitchen,West,Corporate,UPI,5,158.78,0.05,754.2,198.95,4.0
+ORD-10588,2025-12-30,Electronics,North,Home Office,UPI,3,788.0,0.1,2127.6,293.52,4.2
+ORD-10589,2025-10-20,Electronics,North,Consumer,Debit Card,5,180.64,0.0,903.2,142.44,4.7
+ORD-10590,2025-10-10,Sports,West,Corporate,Credit Card,1,203.61,0.15,173.07,31.39,3.1
+ORD-10591,2025-11-18,Apparel,North,Corporate,Net Banking,1,50.38,0.0,50.38,18.18,
+ORD-10592,2025-10-09,Home & Kitchen,North,Consumer,Net Banking,5,67.24,0.15,285.77,64.72,4.6
+ORD-10593,2025-08-26,Apparel,South,Consumer,UPI,5,94.22,0.0,471.1,163.56,4.1
+ORD-10594,2025-12-30,Electronics,North,Home Office,UPI,3,829.64,0.0,2488.92,528.58,
+ORD-10595,2025-04-28,Home & Kitchen,West,Consumer,UPI,1,82.53,0.2,66.02,11.9,3.1
+ORD-10596,2025-05-31,Books,East,Corporate,Debit Card,5,29.05,0.15,123.46,43.06,3.0
+ORD-10597,2025-11-27,Apparel,East,Consumer,Debit Card,2,48.33,0.15,82.16,21.39,4.6
+ORD-10598,2025-04-24,Sports,North,Corporate,Credit Card,5,153.03,0.2,612.12,64.65,4.7
+ORD-10599,2025-04-20,Apparel,East,Consumer,Credit Card,5,86.51,0.05,410.92,136.86,4.0
+ORD-10600,2025-02-25,Apparel,East,Home Office,Credit Card,5,85.19,0.0,425.95,158.35,4.4
+ORD-10601,2025-04-11,Books,North,Corporate,Net Banking,4,31.07,0.0,124.28,51.86,4.6
+ORD-10602,2025-08-05,Sports,West,Consumer,UPI,4,52.42,0.05,199.2,49.33,3.6
+ORD-10603,2025-11-20,Books,East,Corporate,Debit Card,3,33.66,0.0,100.98,39.34,3.6
+ORD-10604,2025-02-19,Sports,West,Corporate,UPI,1,181.94,0.2,145.55,19.77,4.2
+ORD-10605,2025-09-06,Books,North,Consumer,Credit Card,2,33.26,0.0,66.52,27.71,4.7
+ORD-10606,2025-10-07,Sports,North,Consumer,Net Banking,4,37.78,0.0,151.12,41.22,3.3
+ORD-10607,2025-11-23,Electronics,East,Corporate,UPI,5,468.53,0.0,2342.65,382.26,4.0
+ORD-10608,2025-10-01,Books,West,Corporate,UPI,3,23.13,0.0,69.39,30.07,3.9
+ORD-10609,2025-02-26,Apparel,South,Consumer,Credit Card,4,24.97,0.0,99.88,32.31,4.4
+ORD-10610,2025-06-28,Apparel,North,Home Office,Credit Card,1,40.57,0.1,36.51,10.31,4.1
+ORD-10611,2025-12-14,Apparel,West,Consumer,Credit Card,3,65.71,0.0,197.13,78.67,3.7
+ORD-10612,2025-11-28,Sports,North,Consumer,UPI,3,198.3,0.1,535.41,126.39,4.9
+ORD-10613,2025-08-12,Sports,South,Corporate,UPI,5,76.89,0.15,326.78,56.94,3.7
+ORD-10614,2025-12-18,Home & Kitchen,East,Consumer,Credit Card,2,186.8,0.1,336.24,80.23,3.9
+ORD-10615,2025-09-01,Books,North,Consumer,Credit Card,2,28.19,0.1,50.74,17.99,3.1
+ORD-10616,2025-01-24,Books,North,Consumer,Credit Card,2,36.14,0.0,72.28,22.96,3.6
+ORD-10617,2025-11-30,Home & Kitchen,North,Consumer,UPI,1,117.15,0.0,117.15,29.62,4.4
+ORD-10618,2025-03-03,Electronics,West,Consumer,Net Banking,3,509.37,0.0,1528.11,272.73,4.3
+ORD-10619,2025-05-19,Electronics,South,Corporate,UPI,4,603.38,0.2,1930.82,133.81,4.5
+ORD-10620,2025-03-28,Books,East,Consumer,Credit Card,5,42.33,0.1,190.48,68.08,4.5
+ORD-10621,2025-09-20,Apparel,West,Home Office,UPI,5,71.56,0.0,357.8,137.35,5.0
+ORD-10622,2025-01-11,Sports,East,Corporate,Net Banking,1,146.88,0.05,139.54,31.45,3.6
+ORD-10623,2025-08-22,Apparel,South,Consumer,Debit Card,2,84.23,0.15,143.19,34.83,3.0
+ORD-10624,2025-11-12,Sports,South,Consumer,Debit Card,2,197.0,0.1,354.6,77.92,3.4
+ORD-10625,2025-10-15,Home & Kitchen,South,Corporate,Net Banking,2,39.01,0.05,74.12,18.17,3.6
+ORD-10626,2025-04-23,Books,East,Consumer,UPI,5,27.08,0.15,115.09,36.87,3.5
+ORD-10627,2025-11-24,Electronics,West,Consumer,Net Banking,1,495.64,0.1,446.08,54.09,4.2
+ORD-10628,2025-05-13,Apparel,West,Home Office,Credit Card,1,120.99,0.1,108.89,39.99,4.9
+ORD-10629,2025-09-06,Books,South,Corporate,Debit Card,5,26.26,0.0,131.3,43.69,5.0
+ORD-10630,2025-07-04,Sports,South,Corporate,Debit Card,5,132.4,,662.0,164.41,4.4
+ORD-10631,2025-01-25,Books,West,Consumer,Net Banking,2,43.6,0.2,69.76,20.92,5.0
+ORD-10632,2025-01-02,Electronics,North,Consumer,UPI,2,471.45,0.05,895.75,117.85,3.9
+ORD-10633,2025-03-08,Home & Kitchen,West,Consumer,Debit Card,3,60.27,0.05,171.77,48.44,3.0
+ORD-10634,2025-12-08,Electronics,North,Corporate,Credit Card,3,289.19,0.05,824.19,147.86,4.8
+ORD-10635,2025-12-15,Electronics,East,Consumer,UPI,5,194.25,0.0,971.25,173.43,2.9
+ORD-10636,2025-05-30,Apparel,West,Consumer,UPI,3,15.07,0.15,38.43,10.26,
+ORD-10637,2025-12-20,Books,South,Consumer,UPI,1,23.98,0.0,23.98,9.51,4.4
+ORD-10638,2025-01-19,Books,North,Corporate,,3,36.46,0.15,92.97,29.92,4.0
+ORD-10639,2025-12-20,Sports,West,Corporate,Credit Card,3,196.03,0.05,558.69,129.98,4.0
+ORD-10640,2025-03-26,Books,South,Consumer,Credit Card,3,9.19,0.0,27.57,10.87,3.3
+ORD-10641,2025-01-14,Books,South,Consumer,Credit Card,3,29.09,0.0,87.27,35.57,
+ORD-10642,2025-10-04,Electronics,South,Consumer,UPI,5,240.34,0.15,1021.44,130.33,4.8
+ORD-10643,2025-05-20,Electronics,South,Consumer,UPI,5,854.04,0.0,4270.2,611.03,4.1
+ORD-10644,2025-04-17,Apparel,East,Consumer,Debit Card,2,34.25,0.0,68.5,21.82,3.6
+ORD-10645,2025-10-05,Sports,North,Consumer,Credit Card,2,170.39,0.1,306.7,48.32,3.3
+ORD-10646,2025-05-02,Electronics,South,Corporate,Debit Card,4,374.47,0.0,1497.88,308.55,3.6
+ORD-10647,2025-10-02,Apparel,West,Corporate,UPI,3,88.78,0.0,266.34,95.22,4.4
+ORD-10648,2025-03-13,Apparel,North,Home Office,Credit Card,3,62.41,0.0,187.23,68.37,4.3
+ORD-10649,2025-02-01,Electronics,South,Home Office,Credit Card,1,712.52,0.15,605.64,37.62,3.6
+ORD-10650,2025-04-29,Home & Kitchen,East,Consumer,UPI,2,69.98,0.0,139.96,46.68,2.7
+ORD-10651,2025-08-11,Sports,West,Consumer,UPI,4,237.39,0.0,949.56,229.54,4.4
+ORD-10652,2025-03-24,Apparel,East,Consumer,Credit Card,5,72.52,0.0,362.6,128.74,3.5
+ORD-10653,2025-02-22,Electronics,West,Corporate,Credit Card,4,709.75,0.0,2839.0,583.79,4.5
+ORD-10654,2025-10-01,Sports,North,Consumer,Credit Card,2,223.94,0.0,447.88,103.19,3.6
+ORD-10655,2025-06-30,Home & Kitchen,South,Consumer,Credit Card,1,219.77,0.0,219.77,57.93,3.5
+ORD-10656,2025-06-07,Sports,West,Consumer,Credit Card,1,73.75,0.0,73.75,19.57,4.2
+ORD-10657,2025-03-29,Home & Kitchen,West,Consumer,Debit Card,2,80.94,0.05,153.79,52.4,5.0
+ORD-10658,2025-01-07,Apparel,East,Corporate,UPI,3,43.8,0.15,111.69,31.72,4.6
+ORD-10659,2025-01-20,Home & Kitchen,South,Corporate,UPI,5,76.26,0.0,381.3,125.14,4.2
+ORD-10660,2025-09-06,Home & Kitchen,South,Consumer,UPI,5,138.58,0.0,692.9,219.07,4.3
+ORD-10661,2025-01-30,Sports,North,Home Office,UPI,1,258.45,0.15,219.68,43.07,3.0
+ORD-10662,2025-04-01,Electronics,West,Consumer,Credit Card,4,892.42,0.15,3034.23,228.55,3.4
+ORD-10663,2025-11-29,Electronics,West,Consumer,Credit Card,2,530.88,0.1,955.58,154.61,2.5
+ORD-10664,2025-05-06,Home & Kitchen,South,Consumer,Credit Card,1,149.61,0.0,149.61,35.17,5.0
+ORD-10665,2025-09-29,Books,North,Corporate,UPI,3,39.82,0.05,113.49,48.01,5.0
+ORD-10666,2025-05-06,Books,South,Corporate,UPI,1,42.52,0.0,42.52,17.26,4.4
+ORD-10667,2025-12-07,Sports,North,Consumer,UPI,2,68.93,0.0,137.86,24.88,4.2
+ORD-10668,2025-10-27,Home & Kitchen,East,Home Office,UPI,3,128.07,0.0,384.21,103.65,3.1
+ORD-10669,2025-06-21,Home & Kitchen,East,Consumer,Net Banking,2,187.4,0.05,356.06,97.78,
+ORD-10670,2025-09-07,Electronics,North,Consumer,Credit Card,3,356.5,0.0,1069.5,184.91,5.0
+ORD-10671,2025-05-31,Apparel,East,Corporate,UPI,3,65.58,0.1,177.07,56.92,4.2
+ORD-10672,2025-12-11,Sports,West,Home Office,UPI,4,256.55,0.0,1026.2,240.64,3.7
+ORD-10673,2025-05-11,Books,North,Corporate,UPI,1,44.45,0.0,44.45,16.04,3.0
+ORD-10674,2025-11-02,Apparel,South,Home Office,Debit Card,1,119.2,0.1,107.28,31.95,5.0
+ORD-10675,2025-08-13,Home & Kitchen,South,Consumer,UPI,3,180.7,0.15,460.78,94.9,4.1
+ORD-10676,2025-08-23,Sports,North,Corporate,Credit Card,2,84.59,0.0,169.18,42.22,3.0
+ORD-10677,2025-05-09,Apparel,South,Corporate,UPI,4,51.9,0.05,197.22,71.36,3.5
+ORD-10678,2025-10-31,Electronics,East,Consumer,Debit Card,1,546.88,0.0,546.88,84.49,3.3
+ORD-10679,2025-09-30,Home & Kitchen,North,Consumer,UPI,3,134.35,0.0,403.05,116.64,4.0
+ORD-10680,2025-10-25,Electronics,North,Home Office,Net Banking,5,514.29,0.1,2314.3,305.58,4.2
+ORD-10681,2025-10-20,Electronics,West,Consumer,UPI,1,616.6,0.0,616.6,82.19,3.8
+ORD-10682,2025-02-27,Electronics,South,Consumer,UPI,2,438.49,0.05,833.13,96.17,4.6
+ORD-10683,2025-11-16,Apparel,East,Home Office,UPI,5,101.16,0.05,480.51,156.34,4.2
+ORD-10684,2025-11-04,Apparel,East,Home Office,UPI,3,53.36,0.0,160.08,65.54,4.8
+ORD-10685,2025-03-30,Home & Kitchen,West,Home Office,Debit Card,1,89.48,0.0,89.48,26.61,3.9
+ORD-10686,2025-12-25,Home & Kitchen,East,Home Office,Credit Card,2,49.81,0.0,99.62,22.74,5.0
+ORD-10687,2025-07-12,Sports,West,Consumer,UPI,4,65.29,0.2,208.93,13.93,3.7
+ORD-10688,2025-04-28,Books,East,Home Office,UPI,5,39.47,0.1,177.62,66.07,3.5
+ORD-10689,2025-03-23,Apparel,South,Consumer,Debit Card,2,66.32,0.0,132.64,46.04,3.4
+ORD-10690,2025-05-14,Home & Kitchen,South,Corporate,UPI,3,69.43,0.0,208.29,65.45,4.0
+ORD-10691,2025-01-14,Sports,South,Consumer,Net Banking,4,202.24,0.1,728.06,133.66,3.0
+ORD-10692,2025-09-10,Electronics,South,Corporate,Debit Card,1,552.11,0.0,552.11,105.18,4.3
+ORD-10693,2025-09-16,Home & Kitchen,North,Corporate,Credit Card,2,29.13,0.05,55.35,15.52,2.9
+ORD-10694,2025-09-01,Sports,South,Home Office,Debit Card,4,95.93,0.1,345.35,67.89,4.2
+ORD-10695,2025-07-20,Apparel,South,Consumer,Net Banking,1,35.36,0.05,33.59,10.49,3.2
+ORD-10696,2025-05-13,Books,North,Consumer,Credit Card,4,32.27,0.0,129.08,51.73,3.9
+ORD-10697,2025-09-22,Apparel,North,Consumer,UPI,3,46.63,0.0,139.89,51.24,4.5
+ORD-10698,2025-11-15,Apparel,East,Consumer,Credit Card,5,22.47,0.0,112.35,39.27,5.0
+ORD-10699,2025-02-01,Home & Kitchen,East,Corporate,UPI,1,35.71,0.05,33.92,9.64,3.4
+ORD-10700,2025-05-20,Home & Kitchen,West,Consumer,Credit Card,5,138.44,0.15,588.37,112.46,4.0
+ORD-10701,2025-12-30,Home & Kitchen,East,Corporate,Debit Card,2,29.24,0.0,58.48,14.04,3.6
+ORD-10702,2025-11-11,Electronics,West,Consumer,UPI,1,782.06,0.05,742.96,159.22,3.5
+ORD-10703,2025-12-29,Sports,West,Consumer,UPI,4,57.3,0.1,206.28,39.58,3.6
+ORD-10704,2025-03-08,Home & Kitchen,North,Corporate,Credit Card,3,143.28,0.0,429.84,113.03,4.6
+ORD-10705,2025-06-19,Apparel,West,Consumer,UPI,5,66.14,0.0,330.7,115.09,3.8
+ORD-10706,2025-02-17,Books,North,Consumer,UPI,1,24.39,0.0,24.39,9.81,5.0
+ORD-10707,2025-11-13,Books,East,Consumer,UPI,1,10.66,0.1,9.59,3.25,4.4
+ORD-10708,2025-07-09,Home & Kitchen,West,Consumer,Credit Card,3,181.54,0.05,517.39,131.66,3.4
+ORD-10709,2025-03-30,Apparel,South,Corporate,Credit Card,5,117.7,0.1,529.65,158.26,3.9
+ORD-10710,2025-02-02,Sports,East,Consumer,UPI,3,22.64,0.15,57.73,10.98,3.6
+ORD-10711,2025-09-27,Apparel,South,Consumer,Net Banking,4,35.54,0.1,127.94,29.33,4.6
+ORD-10712,2025-10-24,Books,North,Corporate,Credit Card,5,41.44,0.2,165.76,59.08,3.0
+ORD-10713,2025-11-17,Sports,North,Consumer,UPI,5,151.88,,683.46,140.51,3.2
+ORD-10714,2025-12-21,Books,North,Corporate,Credit Card,3,13.55,0.15,34.55,11.83,3.7
+ORD-10715,2025-10-25,Electronics,North,Consumer,UPI,4,278.18,0.15,945.81,60.21,4.5
+ORD-10716,2025-10-15,Apparel,East,Home Office,Credit Card,3,90.9,0.1,245.43,70.16,4.9
+ORD-10717,2025-10-24,Electronics,South,Consumer,UPI,4,685.36,0.15,2330.22,197.67,5.0
+ORD-10718,2025-12-31,Apparel,South,Consumer,UPI,3,83.93,0.2,201.43,59.24,4.4
+ORD-10719,2025-06-19,Sports,East,Home Office,Credit Card,3,248.76,0.05,708.97,154.15,4.0
+ORD-10720,2025-10-04,Apparel,North,Corporate,Credit Card,3,71.82,0.1,193.91,62.58,4.6
+ORD-10721,2025-10-27,Home & Kitchen,North,Corporate,UPI,4,83.55,0.05,317.49,74.76,3.4
+ORD-10722,2025-02-12,Electronics,West,Home Office,UPI,4,492.24,0.15,1673.62,153.0,2.9
+ORD-10723,2025-09-10,Sports,West,Consumer,Net Banking,5,106.32,0.05,505.02,114.96,4.4
+ORD-10724,2025-05-04,Electronics,South,Home Office,UPI,4,295.04,0.15,1003.14,143.97,3.4
+ORD-10725,2025-02-18,Electronics,North,Corporate,Net Banking,1,155.85,0.1,140.26,10.28,4.1
+ORD-10726,2025-03-04,Home & Kitchen,West,Consumer,UPI,3,93.68,0.2,224.83,31.6,4.2
+ORD-10727,2025-02-11,Electronics,West,Consumer,Credit Card,2,674.9,0.0,1349.8,164.11,4.3
+ORD-10728,2025-11-24,Apparel,South,Consumer,Credit Card,1,17.12,0.1,15.41,4.12,4.7
+ORD-10729,2025-10-09,Apparel,North,Home Office,,1,65.51,0.1,58.96,16.25,4.6
+ORD-10730,2025-02-07,Home & Kitchen,North,Consumer,Credit Card,3,150.58,0.2,361.39,47.55,4.2
+ORD-10731,2025-08-17,Electronics,East,Consumer,Debit Card,5,596.12,0.15,2533.51,210.22,3.8
+ORD-10732,2025-08-30,Electronics,West,Corporate,UPI,3,725.79,0.05,2068.5,195.59,4.2
+ORD-10733,2025-07-09,Home & Kitchen,East,Corporate,UPI,3,183.05,0.05,521.69,117.1,3.7
+ORD-10734,2025-08-10,Electronics,South,Consumer,UPI,1,675.13,,675.13,145.84,4.0
+ORD-10735,2025-11-28,Books,East,Corporate,UPI,4,11.8,0.2,37.76,11.79,
+ORD-10736,2025-07-09,Electronics,West,Consumer,UPI,1,490.52,0.0,490.52,91.05,4.2
+ORD-10737,2025-08-29,Home & Kitchen,South,Home Office,Credit Card,5,142.66,0.1,641.97,128.34,4.4
+ORD-10738,2025-07-28,Home & Kitchen,West,Consumer,Credit Card,5,72.89,0.1,328.0,60.32,3.6
+ORD-10739,2025-05-25,Home & Kitchen,South,Consumer,Credit Card,5,33.3,0.05,158.17,34.93,4.8
+ORD-10740,2025-11-22,Electronics,South,Corporate,Credit Card,2,294.4,0.0,588.8,105.22,4.6
+ORD-10741,2025-06-01,Electronics,East,Consumer,UPI,1,474.82,0.0,474.82,97.83,4.6
+ORD-10742,2025-10-19,Sports,South,Consumer,Credit Card,2,119.34,0.15,202.88,43.02,4.2
+ORD-10743,2025-08-09,Electronics,West,Consumer,Credit Card,4,257.8,0.05,979.64,170.38,4.8
+ORD-10744,2025-09-08,Apparel,South,Corporate,Net Banking,2,109.81,0.0,219.62,72.01,
+ORD-10745,2025-10-05,Apparel,South,Home Office,Net Banking,5,121.45,0.1,546.52,164.36,4.3
+ORD-10746,2025-09-26,Home & Kitchen,South,Home Office,UPI,1,64.26,0.0,64.26,17.37,4.0
+ORD-10747,2025-07-25,Home & Kitchen,East,Home Office,UPI,1,206.27,0.15,175.33,34.88,4.7
+ORD-10748,2025-08-13,Books,South,Home Office,Debit Card,2,8.66,0.0,17.32,7.99,3.5
+ORD-10749,2025-07-05,Sports,East,Consumer,Credit Card,4,241.99,0.0,967.96,200.5,3.6
+ORD-10750,2025-05-04,Home & Kitchen,South,Consumer,UPI,4,210.63,0.0,842.52,229.97,4.1
+ORD-10751,2025-09-23,Home & Kitchen,South,Home Office,Credit Card,2,27.35,0.05,51.96,15.14,3.0
+ORD-10752,2025-11-17,Home & Kitchen,East,Home Office,UPI,4,173.79,0.05,660.4,139.36,4.6
+ORD-10753,2025-09-15,Apparel,North,Home Office,Net Banking,4,126.57,0.1,455.65,127.9,3.5
+ORD-10754,2025-10-09,Books,East,Corporate,Debit Card,3,41.52,0.05,118.33,42.5,3.8
+ORD-10755,2025-10-31,Electronics,South,Consumer,Net Banking,3,877.15,0.0,2631.45,456.03,4.0
+ORD-10756,2025-05-15,Home & Kitchen,South,Home Office,Debit Card,1,132.31,0.0,132.31,30.71,4.1
+ORD-10757,2025-01-23,Sports,East,Home Office,UPI,2,38.76,0.0,77.52,21.54,3.9
+ORD-10758,2025-05-04,Electronics,East,Corporate,Debit Card,3,782.84,0.2,1878.82,187.86,4.1
+ORD-10759,2025-10-03,Apparel,West,Home Office,UPI,1,85.59,0.0,85.59,31.26,4.1
+ORD-10760,2025-10-25,Books,South,Corporate,UPI,3,30.75,0.2,73.8,20.21,3.8
+ORD-10761,2025-07-07,Electronics,South,Home Office,Credit Card,1,445.46,0.0,445.46,81.34,3.6
+ORD-10762,2025-10-12,Electronics,East,Consumer,UPI,4,566.04,0.0,2264.16,346.45,4.8
+ORD-10763,2025-01-28,Electronics,East,Home Office,Credit Card,1,239.79,0.0,239.79,40.77,2.7
+ORD-10764,2025-08-24,Sports,East,Consumer,UPI,1,197.54,0.0,197.54,64.12,4.0
+ORD-10765,2025-09-05,Electronics,East,Consumer,Credit Card,4,178.51,0.1,642.64,85.39,3.8
+ORD-10766,2025-07-05,Electronics,West,Consumer,UPI,2,689.23,0.05,1309.54,156.33,4.4
+ORD-10767,2025-09-19,Electronics,North,Consumer,Credit Card,2,782.2,0.0,1564.4,290.06,3.2
+ORD-10768,2025-06-29,Electronics,East,Consumer,Credit Card,2,488.53,0.1,879.35,78.65,3.8
+ORD-10769,2025-07-11,Apparel,North,Home Office,UPI,2,73.63,0.1,132.53,34.99,4.0
+ORD-10770,2025-08-09,Home & Kitchen,South,Corporate,Credit Card,4,85.88,0.2,274.82,40.88,4.8
+ORD-10771,2025-10-17,Apparel,East,Home Office,Net Banking,4,126.49,0.2,404.77,95.8,4.3
+ORD-10772,2025-04-01,Apparel,South,Consumer,UPI,2,99.31,0.1,178.76,58.65,3.3
+ORD-10773,2025-04-20,Sports,South,Consumer,UPI,4,108.56,0.15,369.1,74.69,3.8
+ORD-10774,2025-06-02,Electronics,West,Corporate,Credit Card,4,256.35,0.1,922.86,134.45,4.7
+ORD-10775,2025-03-15,Sports,West,Corporate,Debit Card,3,72.7,0.05,207.2,41.86,3.3
+ORD-10776,2025-05-02,Apparel,South,Consumer,UPI,3,68.35,0.1,184.54,52.37,4.0
+ORD-10777,2025-05-09,Electronics,West,Corporate,UPI,5,855.2,0.0,4276.0,804.57,4.1
+ORD-10778,2025-04-25,Books,South,Home Office,Credit Card,3,35.16,0.1,94.93,31.44,3.8
+ORD-10779,2025-05-30,Sports,West,Corporate,Debit Card,2,71.66,0.2,114.66,17.39,5.0
+ORD-10780,2025-07-04,Home & Kitchen,North,Home Office,Net Banking,3,192.61,0.0,577.83,169.44,3.8
+ORD-10781,2025-09-12,Sports,South,Corporate,UPI,5,110.77,0.15,470.77,82.17,4.4
+ORD-10782,2025-04-21,Apparel,South,Corporate,Credit Card,4,112.95,,361.44,92.81,3.6
+ORD-10783,2025-11-05,Apparel,North,Consumer,Credit Card,1,42.8,0.0,42.8,17.03,4.4
+ORD-10784,2025-06-24,Sports,South,Consumer,Credit Card,3,168.48,0.05,480.17,110.36,4.7
+ORD-10785,2025-09-21,Home & Kitchen,North,Consumer,Debit Card,4,205.7,0.2,658.24,141.77,3.7
+ORD-10786,2025-02-11,Books,East,Corporate,Net Banking,2,17.54,0.2,28.06,8.89,4.1
+ORD-10787,2025-03-05,Home & Kitchen,North,Corporate,Net Banking,5,160.12,0.0,800.6,188.93,3.5
+ORD-10788,2025-06-15,Books,North,Consumer,Debit Card,5,44.53,0.0,222.65,81.7,3.4
+ORD-10789,2025-05-14,Apparel,West,Corporate,Credit Card,5,32.32,0.1,145.44,39.99,4.8
+ORD-10790,2025-07-01,Electronics,East,Consumer,Net Banking,1,188.95,0.0,188.95,29.17,3.7
+ORD-10791,2025-02-27,Home & Kitchen,West,Consumer,Credit Card,3,156.47,0.0,469.41,130.16,2.5
+ORD-10792,2025-06-22,Home & Kitchen,South,Home Office,Credit Card,3,91.25,0.0,273.75,81.7,5.0
+ORD-10793,2025-09-08,Electronics,North,Consumer,UPI,4,175.57,0.0,702.28,152.85,3.6
+ORD-10794,2025-09-23,Electronics,East,Consumer,Credit Card,5,490.74,0.05,2331.02,382.86,3.9
+ORD-10795,2025-04-01,Home & Kitchen,East,Consumer,Debit Card,2,171.99,0.1,309.58,67.06,5.0
+ORD-10796,2025-05-06,Electronics,North,Consumer,Net Banking,3,342.4,0.1,924.48,62.43,4.0
+ORD-10797,2025-07-11,Electronics,West,Corporate,Debit Card,4,381.34,0.1,1372.82,181.37,4.0
+ORD-10798,2025-07-09,Books,East,Home Office,Debit Card,4,39.29,0.05,149.3,56.1,3.3
+ORD-10799,2025-10-17,Books,East,Corporate,UPI,4,27.24,0.0,108.96,44.18,3.0
+ORD-10800,2025-05-23,Books,South,Corporate,Credit Card,2,39.18,0.0,78.36,36.3,4.0
+ORD-10801,2025-09-02,Home & Kitchen,East,Consumer,Debit Card,5,112.05,0.0,560.25,177.72,4.3
+ORD-10802,2025-11-19,Sports,North,Corporate,UPI,1,248.71,0.0,248.71,70.52,4.3
+ORD-10803,2025-04-19,Apparel,West,Consumer,Net Banking,3,89.84,0.0,269.52,86.55,3.8
+ORD-10804,2025-10-28,Electronics,South,Consumer,Credit Card,4,210.4,0.0,841.6,138.54,4.1
+ORD-10805,2025-05-02,Electronics,North,Home Office,Credit Card,1,810.37,0.0,810.37,143.56,2.9
+ORD-10806,2025-05-03,Books,North,Consumer,UPI,3,26.1,0.1,70.47,23.03,4.4
+ORD-10807,2025-08-27,Electronics,East,Consumer,UPI,3,230.48,0.1,622.3,90.24,4.2
+ORD-10808,2025-08-15,Apparel,West,Consumer,Debit Card,4,32.56,0.2,104.19,27.16,5.0
+ORD-10809,2025-07-20,Sports,West,Home Office,Net Banking,1,185.01,0.1,166.51,29.53,4.1
+ORD-10810,2025-03-26,Electronics,East,Consumer,,2,156.95,0.05,298.2,56.93,3.5
+ORD-10811,2025-02-05,Electronics,West,Consumer,UPI,2,343.54,0.0,687.08,125.78,4.1
+ORD-10812,2025-11-28,Sports,East,Home Office,Credit Card,4,53.55,0.05,203.49,37.26,3.9
+ORD-10813,2025-11-16,Apparel,South,Consumer,Credit Card,2,65.72,0.0,131.44,45.8,4.4
+ORD-10814,2025-11-20,Electronics,East,Home Office,UPI,3,443.2,0.05,1263.12,206.44,4.1
+ORD-10815,2025-07-07,Sports,North,Consumer,,4,145.25,0.0,581.0,168.02,
+ORD-10816,2025-11-19,Sports,North,Corporate,UPI,4,87.11,0.05,331.02,74.44,3.0
+ORD-10817,2025-06-22,Apparel,South,Home Office,UPI,1,18.69,0.0,18.69,7.01,4.3
+ORD-10818,2025-01-28,Apparel,North,Consumer,UPI,5,85.65,0.1,385.42,117.79,5.0
+ORD-10819,2025-03-14,Home & Kitchen,West,Corporate,Debit Card,1,97.88,0.15,83.2,13.77,4.2
+ORD-10820,2025-04-10,Electronics,West,Consumer,Credit Card,1,628.04,0.1,565.24,49.48,4.6
+ORD-10821,2025-05-18,Apparel,South,Corporate,Credit Card,1,27.5,0.1,24.75,8.26,4.8
+ORD-10822,2025-12-09,Home & Kitchen,East,Home Office,UPI,2,27.69,0.05,52.61,15.3,4.3
+ORD-10823,2025-05-02,Apparel,South,Corporate,Debit Card,5,43.55,0.0,217.75,78.32,3.6
+ORD-10824,2025-08-12,Books,North,Home Office,Debit Card,2,24.89,0.1,44.8,17.69,4.2
+ORD-10825,2025-04-09,Electronics,South,Corporate,Credit Card,4,427.38,0.05,1624.04,303.21,4.9
+ORD-10826,2025-08-23,Apparel,North,Corporate,UPI,3,108.18,0.0,324.54,120.24,4.4
+ORD-10827,2025-07-27,Electronics,South,Consumer,Net Banking,1,414.71,0.0,414.71,63.31,4.6
+ORD-10828,2025-02-24,Sports,North,Corporate,UPI,3,147.31,0.2,353.54,74.93,3.8
+ORD-10829,2025-06-18,Home & Kitchen,North,Home Office,UPI,1,140.74,0.1,126.67,31.17,4.0
+ORD-10830,2025-02-08,Apparel,North,Corporate,Net Banking,3,17.51,0.05,49.9,15.64,4.0
+ORD-10831,2025-11-21,Apparel,West,Consumer,Credit Card,3,74.24,0.1,200.45,56.12,4.1
+ORD-10832,2025-09-15,Home & Kitchen,North,Consumer,UPI,3,92.24,0.05,262.88,69.06,
+ORD-10833,2025-12-10,Apparel,South,Corporate,Debit Card,2,63.45,0.05,120.56,33.14,2.6
+ORD-10834,2025-11-16,Books,South,Home Office,Credit Card,4,11.71,0.0,46.84,19.72,4.1
+ORD-10835,2025-03-22,Apparel,South,Consumer,UPI,3,105.02,0.05,299.31,88.71,4.0
+ORD-10836,2025-09-16,Books,South,Consumer,UPI,2,42.87,0.1,77.17,27.87,3.2
+ORD-10837,2025-02-06,Sports,North,Consumer,Debit Card,3,25.34,0.0,76.02,18.58,4.5
+ORD-10838,2025-12-17,Home & Kitchen,East,Consumer,Net Banking,1,142.27,0.1,128.04,28.43,3.6
+ORD-10839,2025-10-14,Apparel,East,Home Office,Debit Card,5,102.84,0.0,514.2,168.29,3.9
+ORD-10840,2025-09-06,Electronics,East,Consumer,Credit Card,4,342.15,0.1,1231.74,154.17,5.0
+ORD-10841,2025-12-30,Books,East,Consumer,Debit Card,2,37.14,0.1,66.85,27.19,4.8
+ORD-10842,2025-11-06,Apparel,South,Consumer,Net Banking,4,87.72,0.1,315.79,107.86,4.5
+ORD-10843,2025-11-12,Home & Kitchen,South,Consumer,UPI,4,206.19,0.1,742.28,178.62,4.3
+ORD-10844,2025-02-06,Electronics,North,Home Office,UPI,4,885.18,0.2,2832.58,224.46,4.0
+ORD-10845,2025-01-09,Sports,South,Consumer,Credit Card,1,30.16,0.05,28.65,7.46,5.0
+ORD-10846,2025-12-17,Home & Kitchen,North,Consumer,Debit Card,5,111.76,0.1,502.92,132.72,4.6
+ORD-10847,2025-04-02,Books,South,Consumer,Credit Card,5,28.24,0.1,127.08,41.31,3.6
+ORD-10848,2025-06-05,Electronics,East,Home Office,Credit Card,5,234.46,0.0,1172.3,208.29,3.2
+ORD-10849,2025-01-16,Sports,North,Home Office,Net Banking,5,100.71,0.0,503.55,103.4,4.5
+ORD-10850,2025-08-16,Electronics,North,Consumer,Net Banking,5,890.37,0.05,4229.26,798.03,4.1
+ORD-10851,2025-10-27,Electronics,East,Corporate,Net Banking,4,132.66,0.0,530.64,128.39,3.2
+ORD-10852,2025-11-04,Sports,South,Consumer,UPI,1,128.6,0.0,128.6,33.74,4.4
+ORD-10853,2025-08-01,Sports,West,Corporate,Credit Card,3,222.24,0.0,666.72,130.84,3.9
+ORD-10854,2025-08-30,Electronics,West,Consumer,UPI,2,372.64,0.1,670.75,99.45,4.4
+ORD-10855,2025-07-07,Apparel,West,Corporate,Credit Card,2,70.18,0.0,140.36,45.32,4.4
+ORD-10856,2025-06-12,Books,South,Home Office,Debit Card,5,44.19,0.15,187.81,57.3,3.7
+ORD-10857,2025-07-22,Sports,North,Consumer,UPI,5,133.97,0.05,636.36,161.51,4.5
+ORD-10858,2025-12-08,Home & Kitchen,East,Consumer,UPI,3,50.53,0.1,136.43,32.42,3.8
+ORD-10859,2025-04-03,Apparel,East,Consumer,Credit Card,4,20.95,0.0,83.8,28.1,3.8
+ORD-10860,2025-06-21,Books,East,Consumer,UPI,1,42.98,,40.83,14.52,3.8
+ORD-10861,2025-08-08,Books,South,Consumer,Debit Card,2,17.83,0.0,35.66,14.4,4.8
+ORD-10862,2025-07-28,Books,North,Consumer,UPI,5,26.65,0.1,119.92,40.5,3.9
+ORD-10863,2025-01-12,Apparel,North,Home Office,Credit Card,3,25.43,0.0,76.29,24.16,5.0
+ORD-10864,2025-04-15,Electronics,North,Consumer,Credit Card,3,450.45,0.2,1081.08,75.7,5.0
+ORD-10865,2025-08-24,Sports,North,Home Office,UPI,3,243.23,0.0,729.69,197.15,3.6
+ORD-10866,2025-09-11,Sports,West,Consumer,Credit Card,2,140.58,0.05,267.1,61.34,2.2
+ORD-10867,2025-09-26,Books,North,Consumer,Net Banking,5,43.93,0.0,219.65,78.55,4.8
+ORD-10868,2025-12-28,Electronics,East,Consumer,UPI,4,321.89,0.1,1158.8,185.03,3.9
+ORD-10869,2025-09-03,Electronics,West,Home Office,Credit Card,4,513.55,0.05,1951.49,142.14,3.5
+ORD-10870,2025-07-31,Books,South,Consumer,Debit Card,2,39.8,0.0,79.6,30.77,3.7
+ORD-10871,2025-05-02,Electronics,South,Consumer,UPI,4,469.64,0.0,1878.56,303.19,3.8
+ORD-10872,2025-05-16,Sports,East,Corporate,Credit Card,5,87.08,0.0,435.4,115.14,4.9
+ORD-10873,2025-10-29,Home & Kitchen,South,Corporate,UPI,4,191.82,0.0,767.28,227.77,4.2
+ORD-10874,2025-06-21,Books,South,Corporate,Credit Card,3,22.43,0.2,53.83,17.97,4.9
+ORD-10875,2025-09-19,Sports,West,Consumer,UPI,2,147.37,0.05,280.0,59.82,4.4
+ORD-10876,2025-02-15,Home & Kitchen,East,Consumer,Debit Card,3,215.42,0.0,646.26,192.33,3.9
+ORD-10877,2025-02-16,Home & Kitchen,West,Home Office,Net Banking,2,61.36,0.2,98.18,18.25,3.8
+ORD-10878,2025-03-20,Apparel,West,Corporate,Credit Card,4,49.66,0.0,198.64,59.32,4.5
+ORD-10879,2025-03-13,Apparel,South,Corporate,UPI,1,18.57,0.05,17.64,6.74,4.6
+ORD-10880,2025-08-10,Home & Kitchen,East,Consumer,Credit Card,1,101.41,0.1,91.27,17.05,4.7
+ORD-10881,2025-08-21,Apparel,East,Consumer,UPI,4,38.02,0.15,129.27,37.18,3.9
+ORD-10882,2025-07-23,Sports,East,Home Office,Credit Card,2,183.21,0.1,329.78,73.11,4.2
+ORD-10883,2025-04-16,Apparel,East,Corporate,,3,35.85,0.05,102.17,34.05,4.5
+ORD-10884,2025-07-30,Electronics,East,Consumer,Credit Card,3,646.35,0.2,1551.24,101.08,3.9
+ORD-10885,2025-02-13,Home & Kitchen,West,Home Office,Net Banking,3,76.38,0.0,229.14,69.85,3.4
+ORD-10886,2025-06-22,Home & Kitchen,South,Corporate,Debit Card,4,94.27,0.2,301.66,40.18,3.6
+ORD-10887,2025-02-26,Electronics,East,Consumer,Credit Card,2,392.11,0.15,666.59,68.68,3.9
+ORD-10888,2025-01-29,Electronics,South,Consumer,Debit Card,4,679.07,0.2,2173.02,137.08,4.5
+ORD-10889,2025-03-02,Books,East,Corporate,Credit Card,2,25.26,0.0,50.52,19.18,4.9
+ORD-10890,2025-02-10,Home & Kitchen,East,Consumer,Debit Card,2,95.45,0.0,190.9,55.91,3.2
+ORD-10891,2025-06-24,Sports,West,Corporate,Credit Card,3,224.63,0.1,606.5,146.97,3.7
+ORD-10892,2025-07-19,Home & Kitchen,South,Corporate,Credit Card,5,136.53,0.05,648.52,158.69,3.9
+ORD-10893,2025-08-10,Electronics,South,Consumer,UPI,2,286.79,0.05,544.9,97.22,4.6
+ORD-10894,2025-06-10,Books,South,Home Office,UPI,3,41.3,0.2,99.12,29.88,3.8
+ORD-10895,2025-03-06,Sports,North,Consumer,UPI,1,102.24,0.1,92.02,16.86,3.8
+ORD-10896,2025-01-08,Home & Kitchen,North,Consumer,UPI,1,32.6,0.0,32.6,8.88,3.2
+ORD-10897,2025-09-18,Electronics,West,Corporate,Credit Card,4,505.79,0.05,1922.0,280.64,4.4
+ORD-10898,2025-12-25,Electronics,South,Corporate,Credit Card,4,216.67,0.0,866.68,137.89,4.0
+ORD-10899,2025-04-13,Apparel,West,Consumer,UPI,2,42.42,0.0,84.84,30.78,3.7
+ORD-10900,2025-03-16,Apparel,North,Corporate,UPI,4,100.92,0.0,403.68,144.13,3.9
+ORD-10901,2025-04-24,Home & Kitchen,East,Home Office,Credit Card,2,50.5,0.15,85.85,13.5,4.8
+ORD-10902,2025-03-20,Electronics,East,Corporate,UPI,2,749.42,0.1,1348.96,108.53,3.4
+ORD-10903,2025-03-23,Apparel,East,Corporate,UPI,3,122.74,0.05,349.81,118.15,3.6
+ORD-10904,2025-06-30,Sports,East,Consumer,UPI,2,165.57,0.0,331.14,78.0,4.9
+ORD-10905,2025-10-14,Apparel,East,Consumer,Debit Card,5,96.69,0.1,435.1,134.47,4.1
+ORD-10906,2025-09-17,Apparel,West,Corporate,UPI,3,97.06,0.15,247.5,73.86,4.5
+ORD-10907,2025-12-17,Electronics,East,Consumer,UPI,2,894.39,0.15,1520.46,101.68,4.4
+ORD-10908,2025-05-11,Home & Kitchen,North,Corporate,UPI,3,91.6,0.05,261.06,55.52,4.1
+ORD-10909,2025-06-29,Home & Kitchen,North,Consumer,Credit Card,4,56.76,0.15,192.98,49.25,
+ORD-10910,2025-05-19,Books,East,Consumer,Credit Card,2,27.21,0.05,51.7,19.93,4.6
+ORD-10911,2025-01-16,Sports,South,Consumer,Credit Card,5,147.98,0.05,702.9,156.34,4.9
+ORD-10912,2025-05-22,Sports,East,Consumer,Debit Card,3,62.7,0.15,159.89,25.1,4.8
+ORD-10913,2025-04-06,Sports,East,Consumer,Credit Card,4,167.15,0.0,668.6,163.6,
+ORD-10914,2025-06-24,Sports,South,Corporate,UPI,5,23.39,0.0,116.95,26.23,4.9
+ORD-10915,2025-02-27,Sports,West,Corporate,UPI,3,242.64,0.0,727.92,208.55,3.9
+ORD-10916,2025-09-28,Electronics,East,Consumer,UPI,1,326.37,0.05,310.05,40.83,3.6
+ORD-10917,2025-11-04,Electronics,East,Consumer,Debit Card,4,150.86,0.05,573.27,107.66,4.0
+ORD-10918,2025-12-17,Home & Kitchen,East,Corporate,UPI,1,46.11,0.1,41.5,9.05,4.6
+ORD-10919,2025-01-31,Apparel,West,Consumer,Credit Card,3,42.63,0.05,121.5,35.68,4.5
+ORD-10920,2025-02-12,Electronics,East,Consumer,Debit Card,5,333.65,0.0,1668.25,278.95,3.9
+ORD-10921,2025-12-19,Sports,West,Consumer,UPI,3,27.87,0.15,71.07,7.55,4.6
+ORD-10922,2025-11-06,Apparel,North,Corporate,Credit Card,4,47.13,0.0,188.52,65.3,4.2
+ORD-10923,2025-08-03,Apparel,East,Home Office,UPI,3,37.19,0.2,89.26,21.86,3.7
+ORD-10924,2025-04-28,Electronics,East,Corporate,UPI,2,415.32,0.0,830.64,170.07,3.6
+ORD-10925,2025-07-08,Home & Kitchen,South,Home Office,Credit Card,2,100.11,0.05,190.21,37.74,4.4
+ORD-10926,2025-07-15,Electronics,South,Home Office,Net Banking,3,384.43,0.05,1095.63,208.01,4.0
+ORD-10927,2025-11-06,Sports,East,Consumer,UPI,1,98.7,0.15,83.9,17.59,3.2
+ORD-10928,2025-07-13,Apparel,South,Consumer,UPI,3,25.32,0.0,75.96,29.44,4.7
+ORD-10929,2025-01-11,Books,West,Consumer,Credit Card,3,8.93,0.15,22.77,7.36,3.8
+ORD-10930,2025-09-13,Home & Kitchen,South,Consumer,Credit Card,5,64.41,0.05,305.95,87.32,5.0
+ORD-10931,2025-10-11,Home & Kitchen,North,Corporate,UPI,1,172.55,0.05,163.92,34.56,3.2
+ORD-10932,2025-04-19,Home & Kitchen,East,Consumer,UPI,5,218.21,0.05,1036.5,286.48,
+ORD-10933,2025-02-12,Books,South,Consumer,UPI,3,42.36,0.0,127.08,47.89,3.6
+ORD-10934,2025-02-21,Books,North,Consumer,Debit Card,4,26.66,0.05,101.31,32.97,3.5
+ORD-10935,2025-11-03,Electronics,East,Corporate,Credit Card,3,534.82,0.0,1604.46,234.69,3.8
+ORD-10936,2025-06-13,Sports,South,Corporate,UPI,2,95.5,,191.0,49.69,5.0
+ORD-10937,2025-07-13,Electronics,North,Home Office,Debit Card,5,723.67,0.1,3256.52,342.82,4.2
+ORD-10938,2025-12-17,Sports,East,Consumer,Debit Card,2,203.54,0.05,386.73,95.24,3.6
+ORD-10939,2025-01-23,Electronics,East,Consumer,Debit Card,1,778.53,0.0,778.53,97.9,2.9
+ORD-10940,2025-03-17,Home & Kitchen,West,Home Office,Debit Card,4,199.62,0.0,798.48,172.62,3.0
+ORD-10941,2025-11-01,Sports,South,Corporate,Credit Card,4,124.24,0.0,496.96,149.67,3.8
+ORD-10942,2025-07-17,Electronics,North,Corporate,UPI,5,718.16,0.0,3590.8,743.7,3.7
+ORD-10943,2025-01-10,Home & Kitchen,West,Consumer,Net Banking,3,182.25,0.1,492.08,97.69,4.0
+ORD-10944,2025-09-14,Apparel,East,Consumer,UPI,1,50.47,0.0,50.47,17.66,2.6
+ORD-10945,2025-02-20,Home & Kitchen,North,Home Office,Credit Card,1,206.2,0.15,175.27,41.29,4.0
+ORD-10946,2025-10-13,Books,West,Corporate,Net Banking,3,11.49,0.0,34.47,14.22,4.8
+ORD-10947,2025-10-19,Sports,North,Corporate,Credit Card,2,258.62,0.0,517.24,136.78,5.0
+ORD-10948,2025-10-28,Sports,West,Consumer,,5,204.82,0.15,870.48,189.64,2.9
+ORD-10949,2025-06-19,Home & Kitchen,East,Consumer,Credit Card,1,43.19,0.0,43.19,11.15,3.6
+ORD-10950,2025-04-08,Apparel,West,Consumer,UPI,5,90.47,0.05,429.73,140.06,3.5
+ORD-10951,2025-11-18,Home & Kitchen,West,Corporate,UPI,2,31.66,0.2,50.66,9.09,4.2
+ORD-10952,2025-07-23,Home & Kitchen,North,Consumer,UPI,1,175.19,0.2,140.15,24.08,3.3
+ORD-10953,2025-08-20,Electronics,West,Consumer,Net Banking,2,743.39,0.1,1338.1,158.31,5.0
+ORD-10954,2025-02-19,Sports,South,Consumer,UPI,1,164.58,0.0,164.58,43.15,4.1
+ORD-10955,2025-08-16,Sports,East,Home Office,UPI,3,225.65,0.05,643.1,151.79,4.0
+ORD-10956,2025-07-31,Books,East,Consumer,Debit Card,2,11.62,,18.59,4.99,5.0
+ORD-10957,2025-04-17,Apparel,North,Consumer,Debit Card,3,46.73,0.2,112.15,30.74,4.1
+ORD-10958,2025-10-07,Apparel,North,Corporate,Credit Card,3,62.63,0.0,187.89,60.26,4.4
+ORD-10959,2025-02-18,Apparel,North,Corporate,Credit Card,1,19.88,0.0,19.88,6.83,3.6
+ORD-10960,2025-09-20,Apparel,North,Corporate,UPI,1,66.54,0.0,66.54,22.7,3.2
+ORD-10961,2025-12-17,Home & Kitchen,North,Home Office,Debit Card,1,76.72,0.0,76.72,22.31,3.7
+ORD-10962,2025-07-27,Electronics,West,Consumer,UPI,1,426.33,0.1,383.7,25.49,5.0
+ORD-10963,2025-02-08,Electronics,South,Home Office,Credit Card,1,451.58,0.0,451.58,93.35,4.5
+ORD-10964,2025-07-21,Sports,West,Home Office,Debit Card,2,231.06,0.0,462.12,110.77,4.3
+ORD-10965,2025-07-13,Apparel,West,Consumer,UPI,3,46.09,0.0,138.27,53.46,3.5
+ORD-10966,2025-07-21,Sports,East,Corporate,UPI,2,234.5,0.05,445.55,98.31,
+ORD-10967,2025-04-10,Electronics,South,Consumer,Debit Card,2,452.26,0.0,904.52,161.49,3.2
+ORD-10968,2025-08-17,Apparel,West,Consumer,Debit Card,3,52.7,0.05,150.2,57.44,3.1
+ORD-10969,2025-04-07,Electronics,East,Consumer,UPI,3,511.96,0.0,1535.88,263.68,3.7
+ORD-10970,2025-07-23,Home & Kitchen,East,Consumer,UPI,2,106.46,0.2,170.34,36.99,5.0
+ORD-10971,2025-08-06,Electronics,West,Home Office,UPI,2,320.75,0.0,641.5,116.22,5.0
+ORD-10972,2025-08-24,Electronics,East,Consumer,UPI,3,512.09,0.05,1459.46,244.4,3.8
+ORD-10973,2025-10-19,Sports,South,Corporate,UPI,1,56.43,0.0,56.43,14.79,3.7
+ORD-10974,2025-11-19,Home & Kitchen,West,Consumer,UPI,3,93.63,0.0,280.89,85.79,3.0
+ORD-10975,2025-10-11,Apparel,South,Consumer,UPI,5,80.07,0.0,400.35,131.89,4.2
+ORD-10976,2025-10-18,Apparel,West,Consumer,UPI,2,62.54,0.0,125.08,40.09,4.2
+ORD-10977,2025-11-14,Home & Kitchen,North,Consumer,Credit Card,1,185.66,0.0,185.66,48.43,4.6
+ORD-10978,2025-03-30,Apparel,North,Corporate,UPI,4,44.52,0.05,169.18,55.49,4.7
+ORD-10979,2025-04-17,Electronics,South,Home Office,UPI,1,876.42,0.1,788.78,97.32,4.0
+ORD-10980,2025-07-14,Sports,North,Consumer,Credit Card,1,208.33,0.0,208.33,58.6,4.5
+ORD-10981,2025-06-19,Books,West,Home Office,UPI,1,43.8,0.05,41.61,17.23,3.6
+ORD-10982,2025-09-14,Books,North,Corporate,Credit Card,5,39.01,0.05,185.3,64.06,4.4
+ORD-10983,2025-01-04,Apparel,East,Corporate,Net Banking,5,31.34,0.0,156.7,51.39,3.8
+ORD-10984,2025-02-20,Electronics,North,Consumer,Debit Card,3,530.64,0.0,1591.92,217.95,4.4
+ORD-10985,2025-09-30,Sports,West,Consumer,UPI,4,60.79,0.0,243.16,78.03,4.3
+ORD-10986,2025-10-28,Home & Kitchen,South,Home Office,UPI,4,184.55,0.0,738.2,213.44,4.1
+ORD-10987,2025-04-21,Electronics,North,Corporate,Debit Card,4,575.65,0.05,2187.47,370.54,4.6
+ORD-10988,2025-04-24,Home & Kitchen,North,Consumer,UPI,3,76.37,0.2,183.29,25.62,3.1
+ORD-10989,2025-07-24,Books,East,Corporate,Net Banking,5,42.4,0.2,169.6,50.87,3.4
+ORD-10990,2025-06-24,Apparel,West,Consumer,Credit Card,4,28.25,0.2,90.4,23.98,3.9
+ORD-10991,2025-03-03,Books,West,Corporate,Credit Card,1,28.86,0.05,27.42,10.07,3.2
+ORD-10992,2025-07-02,Books,South,Consumer,UPI,2,34.68,0.0,69.36,29.98,3.8
+ORD-10993,2025-10-27,Electronics,South,Home Office,Credit Card,5,165.9,0.0,829.5,206.84,3.9
+ORD-10994,2025-09-24,Sports,North,Consumer,UPI,3,163.49,0.0,490.47,113.59,5.0
+ORD-10995,2025-10-26,Home & Kitchen,South,Consumer,Debit Card,2,184.1,0.0,368.2,91.81,4.2
+ORD-10996,2025-08-23,Apparel,East,Corporate,Credit Card,5,22.77,0.0,113.85,36.85,4.8
+ORD-10997,2025-11-17,Electronics,North,Consumer,UPI,4,519.55,0.05,1974.29,401.15,4.3
+ORD-10998,2025-04-02,Sports,East,Home Office,UPI,3,82.05,0.0,246.15,71.7,3.8
+ORD-10999,2025-01-17,Home & Kitchen,West,Corporate,Debit Card,3,154.27,0.0,462.81,127.71,4.2
+ORD-11000,2025-02-11,Electronics,North,Consumer,UPI,1,212.57,0.1,191.31,25.08,4.6
+ORD-11001,2025-12-29,Apparel,North,Consumer,Credit Card,2,122.76,0.0,245.52,79.92,4.9
+ORD-11002,2025-08-22,Electronics,North,Home Office,UPI,3,817.89,0.15,2085.62,274.68,4.0
+ORD-11003,2025-04-01,Electronics,North,Corporate,UPI,5,265.06,0.0,1325.3,223.45,3.0
+ORD-11004,2025-11-08,Apparel,North,Home Office,Debit Card,2,52.18,0.05,99.14,31.45,3.0
+ORD-11005,2025-04-23,Home & Kitchen,East,Consumer,UPI,1,139.59,0.0,139.59,41.63,3.9
+ORD-11006,2025-08-07,Sports,North,Home Office,Credit Card,3,192.33,0.05,548.14,125.72,2.6
+ORD-11007,2025-04-02,Home & Kitchen,East,Consumer,Debit Card,5,111.32,0.0,556.6,151.92,5.0
+ORD-11008,2025-02-04,Books,West,Corporate,UPI,3,13.78,0.0,41.34,16.55,4.5
+ORD-11009,2025-04-08,Apparel,West,Consumer,Credit Card,2,26.98,0.1,48.56,15.73,3.7
+ORD-11010,2025-03-25,Apparel,East,Consumer,UPI,4,129.97,0.0,519.88,207.64,3.4
+ORD-11011,2025-07-21,Apparel,North,Home Office,Net Banking,4,67.37,0.0,269.48,99.05,4.8
+ORD-11012,2025-01-08,Apparel,North,Home Office,UPI,2,115.34,0.2,184.54,50.58,3.4
+ORD-11013,2025-03-29,Sports,North,Consumer,Credit Card,5,135.77,0.0,678.85,172.43,3.4
+ORD-11014,2025-07-27,Home & Kitchen,West,Home Office,UPI,3,204.86,0.05,583.85,136.48,3.6
+ORD-11015,2025-05-24,Electronics,West,Consumer,Credit Card,1,188.45,0.05,179.03,31.26,4.2
+ORD-11016,2025-08-21,Apparel,South,Consumer,UPI,3,28.11,,84.33,29.95,4.5
+ORD-11017,2025-08-28,Sports,South,Consumer,UPI,5,243.11,0.05,1154.77,222.09,4.9
+ORD-11018,2025-12-19,Electronics,South,Consumer,Credit Card,2,859.04,0.0,1718.08,292.34,4.8
+ORD-11019,2025-11-02,Apparel,South,Consumer,Credit Card,3,51.19,0.1,138.21,41.12,4.1
+ORD-11020,2025-03-25,Sports,West,Consumer,Net Banking,4,105.24,0.0,420.96,103.0,4.8
+ORD-11021,2025-09-10,Books,North,Consumer,Credit Card,4,24.74,0.0,98.96,43.98,3.7
+ORD-11022,2025-08-17,Sports,South,Corporate,Debit Card,5,119.88,0.0,599.4,164.47,2.9
+ORD-11023,2025-08-05,Apparel,South,Home Office,UPI,1,36.86,0.15,31.33,9.91,3.7
+ORD-11024,2025-10-19,Apparel,North,Corporate,UPI,3,118.31,0.1,319.44,98.36,3.6
+ORD-11025,2025-02-23,Home & Kitchen,South,Consumer,Credit Card,3,74.39,0.2,178.54,32.57,3.7
+ORD-11026,2025-05-17,Sports,West,Corporate,Credit Card,1,189.27,0.1,170.34,30.99,3.5
+ORD-11027,2025-10-25,Home & Kitchen,North,Consumer,Credit Card,4,38.1,0.1,137.16,31.6,3.8
+ORD-11028,2025-11-22,Books,East,Corporate,UPI,1,9.43,0.05,8.96,3.36,
+ORD-11029,2025-01-14,Home & Kitchen,South,Corporate,Net Banking,3,152.48,0.15,388.82,63.76,5.0
+ORD-11030,2025-06-22,Apparel,North,Consumer,Debit Card,2,53.99,0.05,102.58,31.68,3.0
+ORD-11031,2025-04-07,Books,North,Consumer,Credit Card,1,32.25,0.0,32.25,12.59,3.3
+ORD-11032,2025-03-03,Apparel,North,Corporate,Credit Card,5,25.81,0.1,116.14,36.28,3.6
+ORD-11033,2025-01-21,Sports,North,Home Office,Credit Card,2,247.96,0.05,471.12,117.23,4.6
+ORD-11034,2025-07-16,Home & Kitchen,South,Corporate,Net Banking,2,170.96,0.0,341.92,89.77,4.0
+ORD-11035,2025-09-01,Apparel,West,Home Office,Credit Card,5,115.77,0.0,578.85,210.74,3.6
+ORD-11036,2025-07-13,Home & Kitchen,East,Home Office,Credit Card,5,51.61,0.0,258.05,70.84,4.6
+ORD-11037,2025-05-15,Home & Kitchen,West,Consumer,UPI,1,87.43,0.15,74.32,8.84,4.7
+ORD-11038,2025-10-09,Apparel,South,Corporate,UPI,2,57.36,0.0,114.72,38.48,4.1
+ORD-11039,2025-08-26,Electronics,East,Consumer,Credit Card,4,538.99,0.15,1832.57,251.74,3.6
+ORD-11040,2025-11-28,Electronics,East,Consumer,UPI,4,351.56,0.05,1335.93,139.67,4.3
+ORD-11041,2025-05-07,Apparel,North,Consumer,Credit Card,5,21.97,0.1,98.86,29.99,3.9
+ORD-11042,2025-03-29,Apparel,South,Home Office,Credit Card,3,57.42,0.0,172.26,68.48,3.9
+ORD-11043,2025-06-16,Apparel,South,Corporate,Credit Card,1,44.27,0.2,35.42,8.05,3.8
+ORD-11044,2025-07-05,Electronics,West,Consumer,UPI,5,421.02,0.05,1999.84,310.1,4.7
+ORD-11045,2025-06-17,Home & Kitchen,South,Consumer,Net Banking,1,63.41,0.0,63.41,15.27,4.3
+ORD-11046,2025-10-31,Electronics,North,Consumer,UPI,1,324.28,0.0,324.28,74.2,4.8
+ORD-11047,2025-01-17,Books,West,Corporate,Debit Card,4,31.2,0.0,124.8,49.61,5.0
+ORD-11048,2025-07-12,Sports,North,Home Office,Credit Card,4,113.16,0.0,452.64,118.32,4.4
+ORD-11049,2025-06-07,Home & Kitchen,West,Consumer,UPI,1,92.35,0.1,83.12,22.49,3.8
+ORD-11050,2025-03-18,Apparel,West,Consumer,Net Banking,1,76.4,0.2,61.12,16.49,4.8
+ORD-11051,2025-08-22,Electronics,West,Corporate,UPI,3,722.05,0.1,1949.53,202.23,4.4
+ORD-11052,2025-10-20,Home & Kitchen,West,Consumer,Net Banking,2,98.88,0.05,187.87,44.26,5.0
+ORD-11053,2025-07-19,Electronics,North,Consumer,UPI,4,578.27,0.05,2197.43,373.23,4.3
+ORD-11054,2025-02-01,Home & Kitchen,East,Consumer,Debit Card,3,213.41,0.15,544.2,101.37,4.6
+ORD-11055,2025-01-28,Apparel,East,Consumer,Credit Card,3,75.03,0.15,191.33,40.46,4.3
+ORD-11056,2025-06-03,Sports,East,Consumer,UPI,3,238.35,0.0,715.05,184.77,4.0
+ORD-11057,2025-09-01,Electronics,North,Home Office,UPI,2,739.06,0.2,1182.5,42.09,3.9
+ORD-11058,2025-04-25,Apparel,North,Consumer,Net Banking,2,21.75,0.0,43.5,17.33,4.3
+ORD-11059,2025-04-23,Books,South,Consumer,Net Banking,4,23.88,0.15,81.19,26.82,4.4
+ORD-11060,2025-11-10,Sports,South,Corporate,UPI,3,187.6,0.2,450.24,59.81,
+ORD-11061,2025-01-06,Apparel,East,Home Office,Net Banking,3,128.47,0.1,346.87,96.79,4.3
+ORD-11062,2025-01-30,Home & Kitchen,West,Consumer,Debit Card,3,114.38,0.0,343.14,76.63,3.8
+ORD-11063,2025-02-26,Apparel,West,Consumer,UPI,2,25.67,0.05,48.77,14.24,3.9
+ORD-11064,2025-12-26,Home & Kitchen,East,Corporate,Credit Card,5,134.59,0.0,672.95,208.94,3.2
+ORD-11065,2025-07-01,Sports,North,Consumer,Credit Card,3,50.38,0.1,136.03,37.67,5.0
+ORD-11066,2025-02-27,Home & Kitchen,South,Corporate,Credit Card,4,171.55,0.0,686.2,207.09,3.7
+ORD-11067,2025-04-24,Books,South,Consumer,Credit Card,5,26.78,0.1,120.51,41.85,4.7
+ORD-11068,2025-12-20,Electronics,North,Consumer,Net Banking,5,684.28,0.15,2908.19,267.67,4.3
+ORD-11069,2025-09-11,Home & Kitchen,North,Consumer,Credit Card,4,194.53,0.0,778.12,195.55,4.3
+ORD-11070,2025-03-23,Sports,South,Corporate,UPI,4,170.95,0.0,683.8,220.04,4.0
+ORD-11071,2025-03-29,Apparel,North,Consumer,UPI,3,85.43,0.1,230.66,67.89,3.6
+ORD-11072,2025-01-28,Apparel,East,Consumer,UPI,4,101.78,0.05,386.76,150.24,3.5
+ORD-11073,2025-10-10,Sports,North,Consumer,Credit Card,2,222.19,0.0,444.38,134.12,5.0
+ORD-11074,2025-02-20,Sports,North,Corporate,UPI,4,228.57,0.0,914.28,189.97,4.2
+ORD-11075,2025-04-15,Home & Kitchen,North,Consumer,UPI,1,32.1,0.05,30.5,7.17,4.8
+ORD-11076,2025-05-08,Apparel,East,Corporate,UPI,5,78.96,0.1,355.32,99.46,5.0
+ORD-11077,2025-08-15,Apparel,East,Corporate,Credit Card,2,39.87,0.05,75.75,24.44,3.8
+ORD-11078,2025-08-10,Apparel,South,Consumer,UPI,4,113.94,0.0,455.76,158.69,4.4
+ORD-11079,2025-10-19,Home & Kitchen,North,Home Office,Credit Card,1,151.44,0.05,143.87,49.62,4.1
+ORD-11080,2025-04-19,Home & Kitchen,West,Home Office,UPI,1,106.94,0.0,106.94,26.49,3.3
+ORD-11081,2025-05-21,Sports,East,Consumer,UPI,5,65.15,0.0,325.75,86.93,4.0
+ORD-11082,2025-05-22,Sports,East,Consumer,Credit Card,5,101.37,0.1,456.16,104.23,4.5
+ORD-11083,2025-01-18,Sports,South,Consumer,Debit Card,2,188.91,0.0,377.82,98.22,3.8
+ORD-11084,2025-09-27,Sports,West,Consumer,Credit Card,1,69.05,0.05,65.6,15.63,3.9
+ORD-11085,2025-07-15,Books,West,Consumer,Net Banking,5,11.46,0.2,45.84,12.32,4.0
+ORD-11086,2025-06-23,Books,South,Home Office,Debit Card,5,40.86,0.05,194.08,73.4,5.0
+ORD-11087,2025-12-30,Books,East,Home Office,UPI,1,36.28,0.1,32.65,11.93,2.9
+ORD-11088,2025-03-07,Apparel,North,Consumer,Credit Card,4,37.98,0.0,151.92,54.67,4.4
+ORD-11089,2025-12-20,Apparel,East,Consumer,Credit Card,2,48.62,0.0,97.24,35.7,3.9
+ORD-11090,2025-09-06,Home & Kitchen,South,Consumer,Net Banking,4,214.55,0.0,858.2,276.67,3.7
+ORD-11091,2025-03-22,Apparel,North,Consumer,UPI,3,96.44,0.1,260.39,85.44,3.9
+ORD-11092,2025-09-05,Home & Kitchen,West,Consumer,Credit Card,1,144.05,0.15,122.44,25.36,4.5
+ORD-11093,2025-10-03,Home & Kitchen,West,Home Office,UPI,2,84.99,0.0,169.98,41.62,4.6
+ORD-11094,2025-05-13,Apparel,South,Home Office,Credit Card,3,49.4,0.0,148.2,49.2,4.2
+ORD-11095,2025-05-06,Home & Kitchen,West,Consumer,UPI,4,32.71,0.0,130.84,35.77,4.8
+ORD-11096,2025-11-01,Electronics,South,Corporate,UPI,1,688.22,0.05,653.81,106.29,4.9
+ORD-11097,2025-02-28,Books,South,Corporate,Credit Card,5,9.6,0.1,43.2,14.5,4.6
+ORD-11098,2025-01-05,Sports,West,Corporate,,4,21.17,0.1,76.21,13.86,3.7
+ORD-11099,2025-09-01,Electronics,South,Consumer,Credit Card,5,689.01,0.15,2928.29,203.09,4.4
+ORD-11100,2025-11-27,Electronics,South,Consumer,UPI,5,860.12,0.0,4300.6,561.08,4.4
+ORD-11101,2025-07-02,Home & Kitchen,East,Corporate,UPI,1,172.52,0.1,155.27,34.62,3.6
+ORD-11102,2025-02-19,Books,North,Consumer,Net Banking,1,25.45,0.05,24.18,8.0,3.1
+ORD-11103,2025-07-16,Books,South,Corporate,UPI,4,25.98,0.0,103.92,38.45,2.8
+ORD-11104,2025-04-02,Electronics,South,Consumer,Net Banking,1,460.19,0.15,391.16,36.45,4.1
+ORD-11105,2025-10-29,Books,East,Corporate,UPI,1,20.01,0.0,20.01,7.2,4.3
+ORD-11106,2025-08-12,Electronics,North,Corporate,Debit Card,3,526.94,0.1,1422.74,201.16,3.3
+ORD-11107,2025-05-03,Home & Kitchen,North,Consumer,Credit Card,5,109.07,0.1,490.81,123.79,4.8
+ORD-11108,2025-08-16,Sports,East,Consumer,UPI,4,163.56,0.15,556.1,93.71,4.2
+ORD-11109,2025-09-01,Electronics,North,Corporate,Credit Card,3,820.53,0.05,2338.51,331.81,5.0
+ORD-11110,2025-09-05,Electronics,South,Consumer,Net Banking,1,896.11,0.0,896.11,175.75,4.3
+ORD-11111,2025-05-14,Home & Kitchen,East,Corporate,Net Banking,2,40.35,0.15,68.6,12.59,3.4
+ORD-11112,2025-07-28,Apparel,West,Corporate,UPI,4,59.24,0.1,213.26,58.97,4.4
+ORD-11113,2025-01-16,Sports,North,Consumer,UPI,1,63.37,0.05,60.2,16.31,4.5
+ORD-11114,2025-05-28,Sports,West,Home Office,UPI,3,104.51,0.1,282.18,66.74,3.7
+ORD-11115,2025-05-18,Electronics,East,Consumer,Credit Card,1,344.23,0.0,344.23,68.17,3.2
+ORD-11116,2025-07-15,Electronics,South,Corporate,UPI,2,256.14,0.05,486.67,88.95,4.2
+ORD-11117,2025-12-13,Books,West,Consumer,UPI,2,36.27,0.15,61.66,16.38,3.4
+ORD-11118,2025-12-15,Home & Kitchen,East,Consumer,UPI,4,121.78,0.0,487.12,156.18,4.8
+ORD-11119,2025-06-26,Sports,East,Consumer,Credit Card,5,240.62,0.05,1142.94,282.03,3.8
+ORD-11120,2025-08-24,Apparel,East,Home Office,Net Banking,1,18.75,0.2,15.0,4.2,5.0
+ORD-11121,2025-02-09,Electronics,East,Home Office,Credit Card,4,172.24,0.1,620.06,87.81,2.7
+ORD-11122,2025-06-26,Books,West,Corporate,UPI,4,22.92,0.15,77.93,25.44,4.2
+ORD-11123,2025-09-09,Electronics,East,Consumer,Credit Card,5,182.62,0.0,913.1,156.82,5.0
+ORD-11124,2025-09-07,Home & Kitchen,West,Consumer,Credit Card,5,76.23,0.2,304.92,58.24,3.5
+ORD-11125,2025-12-18,Apparel,East,Corporate,Credit Card,1,128.39,0.0,128.39,43.74,4.0
+ORD-11126,2025-06-20,Apparel,West,Corporate,UPI,4,39.03,0.05,148.31,52.06,3.8
+ORD-11127,2025-11-28,Books,West,Consumer,UPI,3,15.33,0.05,43.69,14.3,3.7
+ORD-11128,2025-12-24,Apparel,North,Home Office,UPI,1,80.97,0.1,72.87,20.68,
+ORD-11129,2025-07-28,Sports,North,Consumer,UPI,2,139.52,0.15,237.18,58.43,3.3
+ORD-11130,2025-02-03,Sports,East,Consumer,UPI,5,159.31,0.1,716.9,137.08,4.0
+ORD-11131,2025-05-18,Apparel,South,Home Office,Credit Card,3,58.32,0.1,157.46,46.11,4.4
+ORD-11132,2025-10-07,Electronics,East,Consumer,Credit Card,2,764.87,0.05,1453.25,186.78,4.0
+ORD-11133,2025-07-31,Books,West,Consumer,UPI,2,13.13,0.05,24.95,9.61,3.4
+ORD-11134,2025-12-08,Sports,West,Corporate,UPI,5,122.81,0.05,583.35,124.2,4.8
+ORD-11135,2025-10-25,Home & Kitchen,South,Home Office,UPI,2,159.5,0.0,319.0,87.54,4.6
+ORD-11136,2025-01-24,Apparel,East,Consumer,Credit Card,1,114.85,0.05,109.11,38.24,3.4
+ORD-11137,2025-11-11,Home & Kitchen,North,Corporate,Debit Card,3,97.07,0.15,247.53,45.55,3.3
+ORD-11138,2025-05-11,Electronics,South,Consumer,Credit Card,5,562.84,0.1,2532.78,389.18,3.5
+ORD-11139,2025-10-26,Apparel,North,Consumer,UPI,1,22.95,0.1,20.66,6.71,4.5
+ORD-11140,2025-07-05,Home & Kitchen,South,Consumer,Credit Card,2,58.21,0.0,116.42,36.28,4.3
+ORD-11141,2025-06-16,Books,East,Consumer,UPI,3,10.56,0.05,30.1,11.41,4.6
+ORD-11142,2025-01-27,Books,East,Consumer,UPI,1,34.93,0.0,34.93,17.37,3.9
+ORD-11143,2025-02-13,Books,East,Consumer,UPI,4,18.66,0.0,74.64,32.22,3.5
+ORD-11144,2025-08-06,Home & Kitchen,South,Corporate,Credit Card,2,166.13,0.05,315.65,83.57,
+ORD-11145,2025-07-27,Home & Kitchen,North,Corporate,UPI,1,37.95,0.0,37.95,9.63,3.7
+ORD-11146,2025-07-22,Books,North,Corporate,Credit Card,2,39.91,0.0,79.82,31.7,4.2
+ORD-11147,2025-02-27,Books,West,Home Office,UPI,5,38.91,0.1,175.1,68.78,3.1
+ORD-11148,2025-07-06,Apparel,West,Consumer,Credit Card,5,25.23,0.05,119.84,45.09,3.7
+ORD-11149,2025-01-23,Sports,South,Consumer,Credit Card,3,25.7,0.05,73.24,20.46,4.8
+ORD-11150,2025-02-22,Electronics,North,Consumer,UPI,3,163.91,0.0,491.73,100.09,3.6
+ORD-11151,2025-07-02,Sports,South,Corporate,Credit Card,5,224.87,0.05,1068.13,210.77,4.6
+ORD-11152,2025-08-14,Electronics,East,Consumer,Credit Card,1,303.07,0.05,287.92,48.84,2.6
+ORD-11153,2025-08-28,Electronics,South,Consumer,Debit Card,4,547.65,0.05,2081.07,245.06,3.7
+ORD-11154,2025-12-25,Apparel,North,Consumer,Debit Card,4,64.02,0.05,243.28,68.21,4.0
+ORD-11155,2025-11-08,Electronics,South,Consumer,Debit Card,4,740.51,0.0,2962.04,554.42,5.0
+ORD-11156,2025-05-19,Electronics,North,Home Office,Credit Card,2,501.34,0.15,852.28,102.87,3.3
+ORD-11157,2025-10-13,Electronics,South,Corporate,,4,510.52,0.0,2042.08,422.92,4.5
+ORD-11158,2025-02-04,Home & Kitchen,North,Consumer,Debit Card,4,217.87,0.05,827.91,223.46,4.8
+ORD-11159,2025-11-09,Books,East,Corporate,Credit Card,5,13.55,0.0,67.75,28.18,3.6
+ORD-11160,2025-05-22,Electronics,South,Corporate,UPI,1,767.95,0.05,729.55,91.53,3.9
+ORD-11161,2025-10-05,Apparel,North,Consumer,Credit Card,4,20.95,0.0,83.8,29.07,4.2
+ORD-11162,2025-12-21,Books,East,Consumer,Net Banking,5,25.67,0.15,109.1,30.52,3.1
+ORD-11163,2025-09-14,Electronics,South,Corporate,UPI,2,811.34,0.0,1622.68,194.56,3.8
+ORD-11164,2025-12-02,Electronics,West,Consumer,UPI,4,638.87,0.1,2299.93,350.09,4.9
+ORD-11165,2025-01-04,Sports,West,Consumer,UPI,1,184.45,0.0,184.45,43.79,4.4
+ORD-11166,2025-03-04,Books,North,Consumer,Credit Card,4,17.74,0.0,70.96,30.24,4.0
+ORD-11167,2025-08-17,Apparel,West,Corporate,Credit Card,4,63.14,0.05,239.93,85.96,4.2
+ORD-11168,2025-07-17,Books,East,Home Office,UPI,1,21.56,0.05,20.48,7.3,4.5
+ORD-11169,2025-02-13,Electronics,East,Corporate,UPI,1,526.73,0.05,500.39,86.42,4.6
+ORD-11170,2025-09-20,Home & Kitchen,South,Consumer,UPI,4,115.13,0.2,368.42,59.01,3.7
+ORD-11171,2025-01-22,Books,South,Consumer,Credit Card,2,20.1,0.1,36.18,10.66,5.0
+ORD-11172,2025-12-28,Home & Kitchen,North,Corporate,UPI,3,84.57,0.2,202.97,37.29,5.0
+ORD-11173,2025-02-27,Books,West,Home Office,UPI,1,17.28,0.0,17.28,6.67,4.5
+ORD-11174,2025-06-12,Apparel,East,Home Office,Credit Card,5,56.98,0.1,256.41,73.54,3.6
+ORD-11175,2025-10-28,Books,South,Corporate,Net Banking,3,13.55,0.05,38.62,16.77,3.4
+ORD-11176,2025-07-07,Apparel,East,Consumer,UPI,5,115.29,0.1,518.81,131.89,3.9
+ORD-11177,2025-09-29,Home & Kitchen,North,Corporate,UPI,1,142.41,0.2,113.93,21.82,4.1
+ORD-11178,2025-09-14,Electronics,North,Home Office,Net Banking,2,224.35,0.1,403.83,40.45,3.0
+ORD-11179,2025-12-13,Electronics,East,Corporate,UPI,4,661.21,0.15,2248.11,297.31,4.4
+ORD-11180,2025-06-19,Books,South,Corporate,Net Banking,4,39.36,0.1,141.7,50.86,
+ORD-11181,2025-12-24,Electronics,West,Consumer,UPI,4,305.28,0.0,1221.12,233.7,4.5
+ORD-11182,2025-07-08,Electronics,East,Corporate,UPI,5,237.47,0.1,1068.62,108.63,3.7
+ORD-11183,2025-11-23,Electronics,East,Consumer,Credit Card,5,126.72,0.05,601.92,79.47,3.6
+ORD-11184,2025-09-25,Electronics,West,Consumer,Credit Card,1,156.86,0.15,133.33,17.71,4.3
+ORD-11185,2025-02-18,Books,North,Corporate,UPI,2,36.2,0.15,61.54,23.27,4.0
+ORD-11186,2025-08-23,Home & Kitchen,East,Home Office,Credit Card,5,217.5,0.0,1087.5,320.17,4.4
+ORD-11187,2025-11-17,Sports,East,Home Office,Credit Card,3,30.77,0.0,92.31,21.52,4.5
+ORD-11188,2025-02-16,Electronics,North,Consumer,UPI,5,703.5,0.0,3517.5,668.92,
+ORD-11189,2025-11-03,Apparel,North,Consumer,UPI,3,23.26,0.05,66.29,26.37,3.4
+ORD-11190,2025-02-08,Apparel,North,Consumer,Credit Card,1,83.1,0.0,83.1,29.34,4.2
+ORD-11191,2025-11-14,Home & Kitchen,North,Home Office,Debit Card,3,172.43,0.1,465.56,127.5,3.9
+ORD-11192,2025-10-15,Sports,South,Corporate,Net Banking,5,106.21,0.05,504.5,107.35,4.0
+ORD-11193,2025-02-25,Sports,North,Home Office,Debit Card,4,22.62,0.15,76.91,14.13,4.7
+ORD-11194,2025-09-23,Sports,East,Consumer,Debit Card,1,162.85,0.0,162.85,45.37,4.7
+ORD-11195,2025-02-12,Electronics,North,Corporate,UPI,2,893.17,0.05,1697.02,283.27,5.0
+ORD-11196,2025-07-27,Electronics,North,Corporate,Credit Card,5,320.94,0.0,1604.7,251.95,4.4
+ORD-11197,2025-12-04,Apparel,South,Consumer,UPI,5,36.79,0.15,156.36,39.2,4.0
+ORD-11198,2025-03-17,Home & Kitchen,North,Home Office,Net Banking,4,49.17,0.0,196.68,60.9,3.9
+ORD-11199,2025-03-05,Books,West,Corporate,UPI,1,28.54,0.0,28.54,12.44,3.0
+ORD-11178,2025-09-14,Electronics,North,Home Office,Net Banking,2,224.35,0.1,403.83,40.45,3.0
+ORD-10865,2025-08-24,Sports,North,Home Office,UPI,3,243.23,0.0,729.69,197.15,3.6
+ORD-10101,2025-01-10,Books,East,Home Office,Credit Card,4,28.82,0.0,115.28,45.22,3.9
+ORD-10439,2025-03-08,Apparel,West,Consumer,UPI,5,98.93,0.05,469.92,139.09,3.9
+ORD-10058,2025-02-18,Electronics,South,Corporate,Debit Card,2,530.33,0.0,1060.66,207.89,4.5
+ORD-11120,2025-08-24,Apparel,East,Home Office,Net Banking,1,18.75,0.2,15.0,4.2,5.0
+ORD-10323,2025-10-16,Apparel,South,Consumer,Debit Card,4,102.46,0.15,348.36,81.27,3.1
+ORD-10974,2025-11-19,Home & Kitchen,West,Consumer,UPI,3,93.63,0.0,280.89,85.79,3.0
+ORD-10411,2025-09-02,Apparel,West,Home Office,Credit Card,1,104.22,0.0,104.22,39.46,4.2
+ORD-10855,2025-07-07,Apparel,West,Corporate,Credit Card,2,70.18,0.0,140.36,45.32,4.4
+ORD-10820,2025-04-10,Electronics,West,Consumer,Credit Card,1,628.04,0.1,565.24,49.48,4.6
+ORD-10044,2025-07-07,Books,West,Corporate,Credit Card,4,21.22,0.1,76.39,26.47,3.8
+ORD-10049,2025-12-07,Electronics,West,Corporate,Debit Card,5,845.14,0.0,4225.7,654.28,4.3
+ORD-10849,2025-01-16,Sports,North,Home Office,Net Banking,5,100.71,0.0,503.55,103.4,4.5
+ORD-10240,2025-11-21,Books,South,Consumer,Credit Card,2,16.75,0.15,28.48,8.78,4.6
